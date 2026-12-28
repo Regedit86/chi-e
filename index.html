@@ -63,7 +63,7 @@ button,select,input{font:inherit;color:inherit}
 .ui.o{padding:calc(var(--u)*20) calc(var(--u)*66) calc(var(--u)*20) calc(var(--u)*22);grid-template-columns:calc(var(--u)*268) minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:calc(var(--u)*8) calc(var(--u)*24)}
 .ui.o .ft{grid-row:1/4;grid-column:1}.ui.o .st,.ui.o .tx,.ui.o .re{grid-column:2}.ui.o .st{grid-row:1}.ui.o .tx{grid-row:2;align-self:center}.ui.o .re{grid-row:3}.ui.o .re li{display:flex;align-items:center;gap:calc(var(--u)*7)}.ui.o .re img{width:calc(var(--u)*46);height:calc(var(--u)*46)}
 
-.palco{position:relative;overflow:hidden;background:#05060a url(img/largo-casa.webp) center bottom/cover;height:max(min(calc(100svh - 104px),62.5vw),50vw)}
+.palco{position:relative;overflow:hidden;background:#05060a url(img/largo-casa.webp) center bottom/cover;height:max(min(calc(100svh - 104px),62.5vw),min(400px,62.5vw))}
 @media(max-aspect-ratio:72/100){.palco{height:auto;aspect-ratio:9/14;background-image:url(img/alto-casa.webp)}}
 .palco>canvas{position:absolute;inset:0;width:100%;height:100%}
 .palco header{position:absolute;z-index:6;inset:0 0 auto;display:flex;gap:10px 28px;align-items:center;justify-content:space-between;padding:14px max(4vw,18px);background:linear-gradient(180deg,rgba(5,6,10,.82),transparent)}
@@ -84,7 +84,7 @@ nav{display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none}nav::-webkit-
 .parola{position:absolute;left:0;top:0;z-index:4;font-weight:720;font-size:44px;color:var(--gia);opacity:0;white-space:nowrap;text-shadow:0 2px 14px #000}
 .battuta{position:absolute;z-index:5;left:50%;bottom:clamp(14px,3.4%,34px);transform:translateX(-50%);width:max-content;max-width:min(92%,760px);padding:7px 18px;background:rgba(4,5,10,.82);font-size:clamp(1.12rem,2vw,1.8rem);line-height:1.25;text-align:center}.battuta:empty{display:none}
 .battuta mark{background:none;color:inherit;transition:color .15s}.battuta .ora{background:var(--gia);color:#14120a;padding:0 .18em}
-.invito{position:absolute;z-index:5;inset:auto 0 0;padding:70px 18px clamp(18px,3.4vh,34px);display:grid;justify-items:center;gap:14px;text-align:center;background:linear-gradient(transparent,rgba(5,6,10,.9) 46%)}
+.invito{position:absolute;z-index:5;inset:auto 0 0;padding:34px 18px clamp(18px,3vh,28px);display:grid;justify-items:center;gap:14px;text-align:center;background:linear-gradient(transparent,rgba(5,6,10,.86) 34px)}
 .invito p{max-width:44ch;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.38;text-wrap:balance}
 .invito[hidden]{display:none}
 .regia{background:var(--ink);padding:14px max(4vw,18px);display:grid;grid-template-columns:auto minmax(120px,1fr) minmax(250px,1.35fr) auto;gap:10px 26px;align-items:center;border-top:1px solid var(--riga)}
@@ -93,7 +93,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--gia);cursor
 .scelte{display:flex;gap:10px 18px;flex-wrap:wrap}fieldset{border:0;margin:0;padding:0}legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .scelta{display:inline-flex;border:1px solid var(--riga)}.scelta label{cursor:pointer;position:relative}.scelta input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.scelta span{display:flex;align-items:center;min-height:44px;padding:0 13px}.scelta input:checked+span{background:var(--gia);color:#14120a;font-weight:640}.scelta input:focus-visible+span{outline:3px solid var(--txt);outline-offset:2px}
 @media(max-width:1180px){.regia{grid-template-columns:auto minmax(0,1fr)}.regia output{grid-column:1/-1;order:3;min-height:2.7em}.scelte{grid-column:1/-1;order:4}}
-@media(max-width:700px){.palco header{flex-wrap:wrap;padding:10px 18px 0}.palco header nav{width:100%;gap:20px;font-size:1rem}.invito{gap:12px;padding-bottom:20px}}
+@media(max-width:700px){.palco header{flex-wrap:wrap;padding:10px 18px 0}.palco header nav{width:100%;gap:20px;font-size:1rem}.invito{gap:12px;padding:70px 18px 20px}}
 </style>
 <div class="palco" id="inizio">
 <canvas id="stanza" aria-hidden="true"></canvas>
@@ -311,11 +311,11 @@ float h(vec2 q){return fract(sin(dot(q,vec2(12.9898,78.233)))*43758.5453);}
 void main(){vec2 u=cen+(v-.5)*ext;float k=sf*smoothstep(.02,.16,distance(u*vec2(asp,1.),te*vec2(asp,1.)));
 vec3 a=L(c,u,k)*lam+L(t,u,k)*tin*ltv+L(p,u,k)*vec3(1.,.93,.8)*lte;
 vec2 d=max(max(rt.xy-u,u-rt.zw),0.)*vec2(asp,1.);a+=tin*ltv*.045*exp(-length(d)*13.);
-vec2 q=v-.5;a*=1.-dot(q,q)*.62;a=a/(1.+a*.12);o=vec4(pow(a,vec3(1./2.2))+(h(v*917.+fract(tm))-.5)*.022,1.);}`;
+a*=1.-smoothstep(-.01,.13,max(-u.x,u.x-1.));vec2 q=v-.5;a*=1.-dot(q,q)*.62;a=a/(1.+a*.12);o=vec4(pow(a,vec3(1./2.2))+(h(v*917.+fract(tm))-.5)*.022,1.);}`;
 if(gl){const pr=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,'#version 300 es\nout vec2 v;void main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0,1);}'],[gl.FRAGMENT_SHADER,FR]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));gl.attachShader(pr,x)}gl.linkProgram(pr);gl.useProgram(pr);gl.bindVertexArray(gl.createVertexArray());
 for(const n of['c','t','p','cen','ext','lam','ltv','lte','sf','tm','tin','rt','te','asp'])U[n]=gl.getUniformLocation(pr,n)}
-function carica(){pronte=0;const q=quale;['casa','tv','telefono'].forEach((n,i)=>{const im=new Image();im.onload=()=>{if(q!==quale)return;gl.activeTexture(gl.TEXTURE0+i);const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.uniform1i(U['ctp'[i]],i);pronte++;if(pronte===3){cv.style.visibility='visible';quadro()}};im.src=`img/${q}-${n}.webp`})}
-function misura(){W=palco.clientWidth;H=palco.clientHeight;D=Math.min(devicePixelRatio||1,2);const q=W/H<.72?'alto':'largo';S=SET[q];Sw=Math.max(W,H*S.asp);Sh=Sw/S.asp;
+function carica(){pronte=0;const q=quale;['casa','tv','telefono'].forEach((n,i)=>{const im=new Image();im.onload=()=>{if(q!==quale)return;gl.activeTexture(gl.TEXTURE0+i);const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.MIRRORED_REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.uniform1i(U['ctp'[i]],i);pronte++;if(pronte===3){cv.style.visibility='visible';quadro()}};im.src=`img/${q}-${n}.webp`})}
+function misura(){W=palco.clientWidth;H=palco.clientHeight;D=Math.min(devicePixelRatio||1,2);const q=W/H<.72?'alto':'largo';S=SET[q];Sw=Math.min(Math.max(W,H*S.asp),H*S.asp/.84);Sh=Sw/S.asp;
  for(const c of[cv,eff]){const m=c===cv?Math.min(D,1920/W):D;c.width=W*m;c.height=H*m}if(gl){gl.viewport(0,0,cv.width,cv.height);if(q!==quale){quale=q;cv.style.visibility='hidden';carica()}}}
 
 /* tutto dipende solo dal punto della scena */
@@ -327,11 +327,11 @@ function quadro(){
  const s0=S.h/100*Sh/753,oz=mix(376.5,180,O),tvw=(S.tv[2]-S.tv[0])/100*Sw,tvh=(S.tv[3]-S.tv[1])/100*Sh;
  const pt={x:(S.b[0]/100-(alto?.045*O:0))*Sw,y:S.b[1]/100*Sh-oz*s0};
  let vic=0;for(const c of COP)if(c[5])vic=Math.max(vic,lis(c[5]+.55,c[5]+1.6,T)*(1-lis(c[5]+5,c[5]+6.1,T)));
- const zt=Math.min(.95*W/tvw,(alto?.6:.74)*H/tvh),pv=.79*H/(753*s0),po=Math.min(.93*W/(753*s0),.56*H/(360*s0)),zp=mix(pv,po,O);
- const z1=Math.max(W/Sw,H/Sh);let z=Math.exp(mix(Math.log(z1),Math.log(zt),inTit));z=Math.exp(mix(Math.log(z),Math.log(zp),vic));
+ const zt=Math.min(.95*W/tvw,(alto?.6*H:H-196)/tvh),pv=.79*H/(753*s0),po=Math.min(.93*W/(753*s0),.56*H/(360*s0)),zp=mix(pv,po,O);
+ const z1=1;let z=Math.exp(mix(Math.log(z1),Math.log(zt),inTit));z=Math.exp(mix(Math.log(z),Math.log(zp),vic));
  let cx=Sw/2,cy=Sh-H/2/z1;const respiro=calmo?0:Math.sin(orolo*.35)*.004;z*=1+respiro+.004;
- cx=mix(cx,(S.tv[0]+S.tv[2])/200*Sw,inTit);cy=mix(cy,(S.tv[1]+S.tv[3])/200*Sh+(alto?.09:.075)*H/z,inTit);const kv=vic*vic*(3-2*vic);cx=mix(cx,pt.x,kv);cy=mix(cy,pt.y+(alto?.045:.045)*H/z,kv);
- cx=Math.max(W/2/z,Math.min(Sw-W/2/z,cx));cy=Math.max(H/2/z,Math.min(Sh-H/2/z,cy));
+ cx=mix(cx,(S.tv[0]+S.tv[2])/200*Sw,inTit);cy=mix(cy,(S.tv[1]+S.tv[3])/200*Sh+(alto?.09*H:87)/z,inTit);const kv=vic*vic*(3-2*vic);cx=mix(cx,pt.x,kv);cy=mix(cy,pt.y+(alto?.045:.045)*H/z,kv);
+ cx=Sw*z<=W?Sw/2:Math.max(W/2/z,Math.min(Sw-W/2/z,cx));cy=Math.max(H/2/z,Math.min(Sh-H/2/z,cy));
  const X=x=>(x-cx)*z+W/2,Y=y=>(y-cy)*z+H/2,PX=mix(X(pt.x),W/2,kv);const te=palco.querySelector('header nav');te.style.opacity=alto||H<560?1-kv:1;te.style.pointerEvents=(alto||H<560)&&kv>.5?'none':'';
  /* chi parla, chi è nominato */
  let bat=null,gr=null,ul=0;const rec=[];for(const c of COP){if(t>=c[0]&&t<(c[5]?c[5]+5.2:c[0]+c[1])&&T>=0)bat=c;if(t>=c[0])ul=c;if(c[5]&&t>=c[5]+ATT){if(gr)rec.unshift(gr[6]);gr=c}}
