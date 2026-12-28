@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>ChiÈ, come funziona</title>
+<meta name="claude:search" content="Pagina che spiega ChiÈ, un'app per iPhone che ascolta un film o una serie alla TV e mostra il volto di chi viene nominato. In apertura una scena animata in salotto: divano, TV accesa e telefono che vibra quando si sente un nome, in verticale e in orizzontale. Poi funzionamento, lingue, nomi difficili, impostazioni, privacy e primi passi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="L'app per iPhone che ascolta il film con te: senti un nome, vedi il volto.">
+<meta property="og:title" content="ChiÈ: senti un nome, vedi chi è">
+<meta property="og:description" content="L'app per iPhone che ascolta il film con te e mostra il volto di chi viene nominato.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://regedit86.github.io/chi-e/">
+<meta property="og:image" content="https://regedit86.github.io/chi-e/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icona.png">
+<meta name="theme-color" content="#080a10">
+<style>
+/* Figtree, licenza SIL OFL 1.1 */
+@font-face {
+  font-family: "Figtree";
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAE68ABQAAAAAnJQAAE5KAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGoI0G6hGHIY4P0hWQVKFZAZgP1NUQVSBHCcqAIUEL2oRCAr5BN8eC4QUADDgIgE2AiQDiCQEIAWHQgeIaAwHG0CMB2Ruzj+i9Gb12Xunc3hhwo2h9zgYGdxnFNJpPSqa/f9/TG6MoT2g2X9gpAglMo1quFjbo3Y3vLua3qiN5u7gXYeNmV0Hh0HYYxGWsrICCUaXbQcyilFkrKowNteGqyLIQK7Y5SA4KLFTTmMcfNlhKjB3OnPjZ/W9r+FnEi98XGRkRUFX99sH+lCCofinZEqmZMoLHnTG9R8OzxVvega4k6MRcsITj3P1Zn6SpmmqmGyxrohxJsqeen6xE1HO1VhYJT/w2+x9WkriQ0uVfEAMEBliIRZiFHONte2UVVuX5VXtct0XrltX4fJc6FSooFUtsvqG95OPkiiMwPEbhdFohBHoJaoffuuZd5eFDYCRKcikvsNSXxFS+ZQlhdAUxiDUSbvD09z+WT/AmIQSOZZ5t4ttt9t2q2RrxihxkhZoAwYqVgJ2gwFGYvzqGPzO+mCSgVofBGWO/HoUu3deshw017eV32SVbFVOYsaaUTxMQszQhw2DD6OV8yFn9X/a+/ef3i1/bkIq95CasOJCXTITyKw42/Jc4Df8Vl2mfzf/O8Frck3bJ+Ksif3tl0mgz0S20ytWp4pZIWgESYgohJAgYe+L++XdLYWkL/CpA2BLbsJOGLpa29AaqUKXEkiNLp5e3JG3vQO2wcbVQv6vpta1vjr9JGXImjzP9HIHtNsaVAbuiXb5BHwjfPdSVSut6rLGbdpIsp3IdkAOtmQnT3ZI1lA77CxlsuQB4grMvI6Hetge9ALQDRjfffZwuBFcDqfl4f+XObtvb6r81FlFk6tyIhwIhdAYM8ynTR6ld9W6R3MiUaIpThxFxRqEhv/nOZnu4gQHYp0X/USj4kAgTTj/aW3VnX288sEnId7KxIjZxyTEpYpFEvHEWrx4qRyUk7TM6ns3JohDKM1p/Q9ZsxqQ0M8t1rOch5HGCCGGaRxCwBSpZb1/P4v9fv8zu4Lac5WMU0hGSt7X54Vgdl0eytx7m1IE8dznq02tO4Kh4IVdzuT3wFENwf93naICQhUehBpyCC1MECZJhjCbA8JcWRDWkQthA0UQNlMLYVcNELpMhXCwGRCOMgvCMRZC+MYVCEOGGJZZzrDaCCOIIuKKiyAI4CO4DFlmudVGCHAwPDAJ0A6ohAcUQYmdhyG5j7nzOAEC9+Ae2wgnkAJB1hiWl+rqqqYb7U63Z1wqyoqq6SGeQAgqKCqllzFYHIFUgWK4RmcwBqsLEAx08gJK205CsvsuQMAYQbi1P+uPgLnka1sAEwcgjp096ryun00B12JyIH7a9VAPKNfo0hveGTjuO1eXfFQ8cviCevdInHNuLToRVO76L+edNQz35GXYJXj6230Fdg2Cs2haHFhtijvrLryC8xk6B+04n/nK7Z8ZFWGciQ6cNj9kN2g+ZT4A2wr7i4M/ZM6ZA/jJ+BALEvLiU4rN+OP4cbyD1KHsdabS1MP4U6Z/TTv5a9b5mN7QE4zfhQvjQizIQi8uBXcx/CB8nIObYBp6CN2ALrBjbH83tFGeS0x923stbDqskczYAow8O1e2FPEjMeQPl+A5sydR5Q3ArLfU2cXpp/FftB929wXA7Mz77Q7Bfb7J+5KWTWxu9UPdLhXmX9vtj58yfzj9bqex1cksmpnEGKZvSrGcUr/5Ddln1bo3uyDuH6tTp3N/0NfexLJ6nAK7IuQz7KEf+kb1ktadfDzVU5CGK+fHdz8udQe1NqX84w2fnN+/kid/QL9f+esS8Py6FGnfNJWL0y8I6jnYpKBv/QfDWCLZvH18arMuHzNu1PygPtCImpulU79hPpkuXy5OCPu072uO0oPr11bQhVU9CR4ak1Etd8N4JDhEOMawJS1ca98/DzT3F5WsUHVXwqQDn9c6Ht/rRJ5l5wlaXXrmKpuFjHhW5hm3p1Oj822mKJ5yRsGj5bOIxXPL/mCEalvbEIHqG5Zn+U+xPyme4jHvzdSdaDb10bD+CD3ReE7rgdICMiOPV7B3umZXJMr7R2dfy6QdXqKUxsdnnMijM6rXbfeNR4eMHVJsHU51R09dspVjnqo7G51FbI/7GuqVEYqJmdujySJKrcXE1BPDGR9OESjYOHYloYURQeB0XMKikqqy/oRg+sG4s8R7gY1jQUyIxr6avHgDmRz+HLRtcMOpJ1heCyb7i8A7TjJ3FB95v5VhbaAcN5afKwN+hefCST4c5KL5/DMvLnvEuzKxFDX1z0340MzoKL/IBvJcPjF4vGwrXpnXpnjoodun4dWxzbq+IP5EkrKLf7KUtk4GfEgLi1j58GvtaOltO6eEG0JJk/ndNkZUpnBgS+Ui4uYjWe2ndIKvJd7ouWZjNME0L+0y0zxpgAlvAfA/I31LqWTjFo5ZHHTKAnfPA6Hz38eO/x1RbPf+wNe5CEeaBc/RPZF+XukfUCHwUCHwWCHwYiHwciHwakt5w+HygdNnlOxMcWngWt3DM1VyO/D38azF9y+ozlohszskSY0goPyvCQh7ywZMBMgf+bmOffbNiWOJHWQVSbQGvXK9czf/7NzWrX0t6OhbuG9dI/J8eXfCnYrgq7cIbiE46JDTzrjghtuohnNjlwy+F6++qtLoDHe9xO+5PD4sEIrEEh1Z88sdGhmbeO+bXwiy2fDrkRBcPeDY92nKtBmz5swj51+2A7x6u2gMhMURiCQyhUqjM5jjFkiW2Zx0vfTgwwKhSJxJQprdkpmUKrVGz2SB0PRX+AA1b4Hwy+ldHYLMUf3VD8A/1nE7wO3lrtAYCIsjEElkCpVGZzC5PD4sEIrE0tpg4xzoRjPhxCMVNAbC4ghEEplCpdEZzHFrWM9nc9L10oMPC4QicSYJaXZLZlKq1Bq9Uy2IZh9DI+MyGXb+GTvDml3tojEQFkcgksgUKo3OYHJ5fFggFIml4y1wHX1DI+OTNxGPP3BH7AwigV3QGAiLIxBJZAqVRmcwxy2gA2xOusbjw4IMEYkzSUizWzKTUqXW6HXmG2eccca15KT7V4DKtyADERPOXy4AOR/qjDNYxZHoypQqtUbPpEO4zBcvG84NHUFjICyOQCSRKVQanTE0W5oJ61CFk66XHnxYIBSJM0lIs1syk1Kl1uiNt0ACfUMj41OTQfQwIBFIMKA8h1qYMJ8xZ1cMjYyXAlIRCLHGoLJ7HImuTKlSa/RMngTq3gJhk3q4HXjdKKUZlqXRzK97GnQZoBkdqZ+GRsYtg6bO8zVAgio0BsLiCEQSmUKl0RnMsFY6bE64KwMeHxYIReJMEtLslsykVKk1eh+zMqu1RLa1MI1C8KNKR4blAECLG+7zRTtjeGsXNAbC4ghEEplCpdEZzEvPgBxQaklPfFggFImlnaEGDBgw0PmGqHi6xULMsueQzvznQnmaArxlbQj69b7y02a+MrP2WqExEBZHIJLIFCqNzmByeXxYIBSJpRsAjUBCldxbOGo6+Co34vRTwPbMdUTv7xx0wQ1rXnL9soAF2BWwG2B/QBfgEMChgMMAhwOOABwPEEyQeR6hgaZ/odFoNBqNRqPRaDQajUYbNKLRaDQajTY83LUAAAD4aKoRqnmoJf0t2M3+uixxiEMd5nBHOL79u7uCsMipBAEZBAABWgE5CEPCVMgD8Xmz6/91mnSUFwuPRF7ji3CW0F30aApl333woNA99KLqoc7XWzbBg0KbBxqdnpQfXLqLR4Ik/uOjd/xm2iSnfD8R3g2Cvb7nFcx+XJQ5RLaNh6H+SYkzGL+SQj3Kn/XzBgIvXG/wvxo0BWS/ybhHTWsOoMCzKykpJSQHTFdDipA0ywNyd4R8TrW0rtrz5cykzwV/W+9Hv7A4n50G0VMKN6Ayn7sXqxSh30eAB4tujwcoJVQMQgHCJDHPFA+d52vCh8apC6ErLAXpf6MmXstP+cQxKqHCBpplNz/JG1Dw4tCNcDQJIYWEgLcDIgJejdBMYStnSfm5qWoNyc3bkZlwNRKeHvAMxOZH4PghYZS+4rDSztLO/V3o3OU6t8jzSY86w02aKmK5ZdAJ/lMrW6hWJpWk71ZCxwEqJeetOjFU8kfjbfgkj4pHJ7vvMQjk2Vl6SwoVtkpgwhW/gcl5U3jmyaaRjMpamCSyk1u74ueiiGFmRIAS6f61SKKUXrYLxigj5OSIrDaKg97PZ9yWG2VKLYqCMFfamhHuO1eVNpU3l0izWFqopYhnJmeRiCVrUhMhiiMOjwhbPH0VGk15JtFWvXguowwjq1QoU4Uyb7KS0VKQwVEkEERkFhSFSs4wi6vBYBmf7w2dkAcdULTi60oJiRX07R/mObQ4fKSCyKwjSQ3wnm/JoOfhk0eHhkoEOoPeVp6lHE7Nb3Cz+WsCSs6SIsyX1VXL1R0LPk70AST+AJS9p8tW/zrtnB63kiMEELj4nDiaRNASw/KCHFebLaPd6SHOlaNr0Q3Tx+agPL7gh2d5u+BLSuksDpcvEIokcghGUFxLGimz1WZ3+IOhcKQikayq+dfwzkjLrLZ59ej11aXrd7SQGRH09FUDNkrbZFf2Unly6AjsBzgQ+ZVo3iGwG6P1rdl4ozDv6wFcAEAGdTugCI/4EooGULbXDnfM76QlAP6tuCDBZzluz8wpW1CtRtoMed1gihWVc4E6nT9XQhnM9s7o9s6ceO/CUbRWnk6vGVapASlZp/1nDACB4PbrfVte2KGI5NO4E6W6mdtMn45WEwqDVyogaYigh368zaNAoB6DyVIttlxUJlMrW/cu7NJBjGP84ptifbG52FosFecV1y7e0UJvOa9lc2tGa1UcQ5oiG5cfrZSTS0NgzMTXxdpiY+y5f1b/ATYBALHcjgHsyMKRy0cuG9Y6eofHZgHgm+evPHrlxSu/utK3d773N70rev4rxvK9gABzAFu7pB8g50teCOnrHZ+ud1jvlG2u+d/HTvvXf7a6bbXdVtlujbUeuK/PRmcgBKRIk6USD5+AlIycgpJaPIyFlU3CBOF1pdlnh/2eeD4IC6YLIXfygGJBJaqba42ZMsw2mjyZH/ehFjPZbP/Pa75uPfZ67E4bXHHDVTf1Oh/gMwsc88jFkPjSQ39ZFhz/+cTmkLnVQsf97jd/2ISE4uDjkiBJSAUWNg4JIRExJq30NLSMdO4ySGaXKImL2Wu8RvHIlC5DFp+iCc/tVylTroLfOOFJT1bfwj3hDBHTTDdXExlv0uAIPzA9HHkQAuS6CpXIBD0ImcmSOvYCBPHZB0lSAnauRKYkBBmcn5YM9OtMVnIPeCIyHweYYqgiFHrMqkqK4p7nEAUgqIWf6QyQvQZU/QEcBV0FgKKYOCHsq5C0CeXwFjQc6xh5sjbkKZ8d6gtJKhG67q/6qu/QuBocucNSSoQVtVJqiAxizCvqpZlRgBJJTKNmdzvCiWFaygQ69PJQklDt0MJU8+YuDgxjMQ2OUZAKjbwOkDsaJUcvnPIg1LpmcJPKAjrTxXBkqYBNasGIzjVOVLfqFgUNzGdNqSlAcgkicgULMiQMZ2Q1bCg792WUx9o7FQXLAYa+w1McTcNpaPvOefRSWpiBLnu84dOiUx/ud/p22yLD4igIcfnats5OohwYpiSJldKyINXjtLv7rLs4ujBYPAZBJs3Y7rCJoDA0jlNTrZsss5O+/LNx23f380nMYYwa2JE9CkrTD3TGfucVENUNpTwmD5nznGizHnM6MKlZSdRd6lEf+L38Lpp/tEDVRhwbWAUdbXt/5JQLZ95miyABlMm7IWAyLKTQZxFB8/N5+hOrfOk/JTEzPSn9Pv5S//+6V7pmxZmZhn34JKL4Mfe1auU56hUYZc2vMfvSnhFNtojwN4JVkz4Z2/hP0tCnffTGrOhCTBCJu56GbSLAZtBIZmAp6HHh/O1zlOTllKyIGA7Yn2vLSb+6cT0UFivJmDAaSvYdw9AwjzgEVG8MawTYGvKqZBv6zXljABA1ylTyjmTNjpSI9fJkxe/4RUX/fvwMjGewYdot6RYcIt5dUPpbdS3XFRtRul0OuFO3qbA8ewCj0iWcKHubDoqNdtH+5kFoOYJkK6vUleoozWQsufA9mTUulLq7w2KaKBg5gnY/dOSPAIc04TbtjdgQxyh60N37fBu6uKcL2kNUIxJlL2Kb2fYNUDxIE8WoLaRfBxMGLPiULzvbm1ekgToF6xQnqSQcRIQG1QH8hn34bD6ctQqcUlw8EhAWoetn24CHtetVtfTU8Mmz9yinNc9VOmy5dT5rx2PULDnjwoPrlp4DAas4E4jSvMOX/tbc7MGlTuXqLyrvMWpxK1bcPtwRr/N8mEywVd4sqKaspigQAO5xC17MqDu2VhhMp4DrxilcnaenFm98lmOw+WpOaMosrE1vD1xdN1/zh7+uO2ye+8JCIAGSIYrrXbS+Bkf0bnzmUlN9zcWVfjjpRdna2KNvfY5UfzoziGFIihukpVQXkCOzxUrD3f2MjIWxiX7zqG7ZRaAmGRPiYopNS7epq/3Qz2b8Fi2aqa9nL9nToU+378KGx+g+MepuePUBTBG76MjRCDjbcHIBDrtbifDDqemiGsLojHRGHLIG/Yy+0DuLvb5DK8im6aIc6VuFjdbsp7nie9F1KnkGigXJFkO20GrP6wT7zKxlZ/vOhiZpxg1iq2Iq8msKOj0vNSufeuO6jU3nzboFTKn3xzIEQEn9YZt7Mr/ofdnce7PU3nLWCqcqK9KcviaVho/h8wQy+t4HKK5xOvm+ZgmGQ9gUpBgMCGYAJpSWynDYIET9KsWLtC2CW58ER4SGj822tHNPb6QMXQRvxnFKjb5Ja/mNqXIzHqYOlLyXVaefNZFk8RoS0faWbQ2zkGaq2edc7DB5gMTDKUG24OMldFfFOoaoyRaORVm5DWjkXKfFuzazYHiU6ss6AtCLkvLdMveoTMnIdQlmLdoZv2w4YdLsbGK2raEmCN21h5Zvd5u3OSm9OMbETTPJM/Xg71LjnFnLzJbX9RPrVt0RqYliZsKY393JW368NN1zu9MWuRDcCqdxq6/JaDXWw7cu25a0e7M2kDP2Zua3R6TWSYkDEYVaL4x4ZIsF28lML9tNpXpK/rqR093T2SHG13RXGv7vJphWTd/1Cf4eJI7O5vdeKYlTchyj8uRGuodTs85I1ofHumpO5ZowHNFgg0339Dndpda2UfoyNxqwQJRojIlmim/bKGup/QcuJiVvVd87Q0n5JlLuaREJ12KqTTqr3Jb8bZ0sVnCKM3c1di+6BrImpvdF8HrJv/FHP/+FsV3GlIkhM1VIU6N8oLx1Pu55wCbJo72WebhfP1yfTfkX7VP0EuJS8Glbjfrdgy8d2g0mEzrQbWUMZiG+A1GqvS/LqNcxRFfjr47YLnznHNL2Z3IsBHthvGTCWIIuY/LeGNOp2aTbdChIGWKNv8FCs6TWAc633TPhrV/No2nIIycnPt/TgEYE2WxThfNuuGmXht2lPra5J/uHnuvzSCtklD11IrvQoxY0O8eCc03Ev55rlPm+QhiRsRiDML+HIPpP/v7d8hO4z3HlzWHDQnVJVdX+INR2PaGtS/+whn6zSVnjLePNM0I7fi50mfq0tNWsU+CcrtY0KL+6dWJLmeVlRhEJ+ZLVWSjiETfvZ2Ww2Wjxe/YHk09FDao7VCrvsphTzuspx2KMNmF0hTNuWwiocyr/oA7olE6n2+EOJD2VCsvouvBaVYrXNXzIRJaex/oXNb6fXWm8NtUQHIczFmM+EsXY48vqHCFbDIRrgSAlEzEhzIp1k7PbIwBMYmmL2DKNUROGerLxjogi/poajED3GhwJD/d1xjqyPl3c6RHCZ31B4NLgAPWLWLiu3icODHUoE4bk0AQx6FsnZpzg2BfSea+O830o2RwiJWdhl/Iq5iEa1Ij0+9htS6AxcHGfBUMYe1VBalZufOUhem1H+B7ikU7dzRZku1c3WO2FdWB2rOFIrR4JOoNZH968uILs7c6Woh8UTApX7OMHhMS3nZ8WEsmn3pOZVZnKyJlFcl/iJ8476nnnjiRr+FbMp2FXYtEIIG/thBYVbx3w6PeCrVBQmTOwb61uVnPUtZP2UemgAmuXYzf/uXkL6bZ3g7TiIXJUDKE3zKfTnJHXE8z9ZVG3z20rX9IG0ga2PUR9/2AoluFDN79ZuOKN45w/D0FBePh1UzVf6cNgsWswhPhRTO6r5BvPoectHj1OJsyB7dh5gtLjGj/p2A6WpVfviAX2p1Ll+7fHqrAWXtTeQVitRJQhcc13GLvDEeOqhQ63NMqxmhzEloi3VQjCwy8mNoa8/dPqgtvGcGIDshGKC0xu9nQcB444fZlCG4FLi2LoB9pCM2uGN5tQYYNfN1LPu6VLUakafJueOhCL7Z8+I+DoLaWcXhbSHB3rNSsDhYLgCoe9OxIipuegpVVNNJnPYt9hIVf3WgeoGSagoxDhs/aj9g0+fJ+Kqy4Zn1lCa6NNnns6Zd1k2rTVWRZcKNnzbXwprdj1mPXabS8hFrGsDEm5+RHxBcL26SBXHggP4+VWv1OE4ksdOQFCn6k22+lDX1Sw4P8FRJEXLP5/oXur7Zq/nJgaygOYq9HAgdQMT9ui1dXbY/79qZT/wNZoEnG1OwxQwsbueQR/mmEe1ft/p04fWNgWWdEGhNVDrpqhiYczJzmG28GGhvKD22LV8XV+14E5c4Jrjz+K2GdRuu6aGrJ7DmWXvNO4OhLhcSx0erhN+fN/nayFVElCK0uGYPR8mvE8ZgtSpkjQtB1Ug2Fi/nbRE254vNwJZjS2vo6OAV7OLVkWTsxXWOMfDruwY10k6uaIXPlPNTVfaWz+g16vhU51f4YrVDG10VNLZJ/mU0eKKic+uVoWPsohmGyST0a8pu1Ak46Fcv7uPTU4sZoyx2opVBUnrRnU5LedArFRXtFWP8tYLcINmw4HqnDKGjCpYT3USNGm57Q0aJTK0AwleNh5A30K/aQTEpPsc0lyjn2EGMFk0YgcxQKODJufKbt+Tjspcun+fe6i8iWLgIQ5RD45Z3DVs4bAR68Pea+GB8LEufD13ss7Q75T7vNukPa79yJc+ALreZY94iQOPCt6TgRIjL8vsb3g16RNlmUAO/qC6Tm0kH7KgdvpoSq32VrlCW0Z49K5DMI7yqDeoZvC0QeV/Bne8fBYY52NF5AYWGU2VcFa8ycSESEHnReeDCbyvfOkEgPTGByXUGhrk+0LQi/cqKhlGL6430cKanY3hqFZqdV8cxOpmeNwqOc0kJSpyiBvd20ZW1FT70HdqoYixgNP8WdKh5hN6dkioYMtMQEoHQlDz4+OIMN42fMPAULWksgchx2Z60UOpcKlEMbVakEcnQqJVcE947DYogCq9ENgdTOZGjWvYymvRAl5FaLY5yHFMZ8CgnyQ2/ZOkxFMTK9OnWt3IHN2TiIR6EYZPoyMjtyIQPckFteAj4psUoVLIYjv3KIw7qp8hEm1+S2+8TElON6p41dmPfqmRrCeYK+SrFI25nY517s0khQEeQ4siYxakGqO0uPxMbXoWgJO4A6j1UQbeuzdyU1nJaT4TnjnNfD0y0JbJrTFMziWmFim8HBFYRN8PaJEyFodMttmQ1prCRKJyK8H8ftBYmYjLHnKuMIojnEjFnkTKRdEMFwY/dOkYBjPXu0RwmhIJKsFvqk4KGOVk0U8k6u+YhRw/YL/wvE5PrE+fc6uJ9za9gPx1BhX0RHvTiTNnpTjcrvRBlivbRFtQ1z99Efn5jvPiR3Hx3oCp3O/H8PA9otqtKnezJNi5SqeyY2h3qpm0FqEgzJ6+W6mlqqvGJXRoqfvWOMRqkBXarS4Suoj3DgXZcXgz/ZNPw+WOk/FI8POMZEWa5Jt+Y0qO/Bjuz0r80eWucuKz985UnYjQvu6MOkwDe//6L5rUM/+KRb8goeeS/AUsMBdJDdrc0A/EE8ps8831irgKy18DiPuGE9ONhv4xog9xjfkTLhR+dv7MuUz3Clp44/TDAJLmVBIOEtBwZOIIhCT4HhUIi9XqcX+gQASwFG5u5JvlGASi0eHEm7KJDKNNdiK3+JiTotG47JhT4L/ITjMenUYDvfhfXvgPWrOO9zxdRVdZ1QAgIREsjrLjdMXcU3cruLVHhG4/NLPmounLpzSxlJw8djPeE/f2r4ut2vNLnx299Rrent6Qdol3PHH5o6bnbvNR3+8OMqy9sV1x0HVy53FjqQVuobYlfs+4jQXTlw8of1lLVGqCcgUSDcKr5aiazQwuLOe0AuPPyvI/fk6n/Qlrk5noQ6sf0K5ly/Yq6znB42y7M8LGLtZPy1Sm8GlbqGBzaJEIhYVOwV6f9DY9tCzBzk5QiHH8CRSAU+6qz1m2J9KeXx2urJSJ4LHHPLucFiwOPHgPyfwUW2rm8dBM099MB8fBjhKb36Hv6f9QNKYy6ogmUKhvnRwHTHh6ihrXIjoq+RQSCWHKhfvmH2Ob2KnUEBOF9vyU4zfnyLbOLZwQCeH9bWlhjQkLd6qxUphslRYWNyXOWCuNWTz8LhY6ZEpUDv1wBjVa9B4rRzMHCSlule0j7enbR+U/vB/ACXpbG+2VXz4/voavsReEbPZozErx1ka7i9saERlWT8/q8+i62tVaC1JYjX1KmBMt1TCqsSUhcY4a62xIiFG5bUlCxt+s4kYzS2Xn7hybHGjxWqo34xqAmitSI9IbVyeTSrlWQX7pF3BmrTJqIGiyo4OdARNdABZurlZogmgGmP8yGeQF1LB5dViQlclVpWroNz67EhJrEG1gSaJGfHUOTTaUOKBPPTvedzvW5EyagzqYXXQZjTQUsPpDIFxI9YEuKdovfxkUi/TyK5WmSkL8UTIuYIuZAHyVmONSs3dUbpX7jZ9IH34NfbqwAci7TB4TJPaIV6S0PEqbZBUZoWioiN4ScFTYjRMmbCwWISAifqPBnRP7XLDB3eIVJmz6usz9DwwiXw1c+rUSgfi/Cq7cEUZfXnd3zNarrF0diPECGNW+KveoS+kn32iAutoCr3g2brzUwuYx0qmLh3FmCyaJHMWvs5hBb4NvSScLE4U5VaXZpN3jYcJWiHrZGkJ45YtVwiCPW8Nc6s+psv8XLgnvsSgOwiGaHktL74RmDKQw/qWyXyPme05tTD7g0+R9wOavI+6fnBlFaosFkTjcYCrNISECqKwIsvf/wKn+Cc7XvhOBoxVjE4+fOlNLvdlIQdz235lfMtkfscYcT+MbwE29dbcj4emJ1NIkbQN3KGZvFoF7DWYJG2AFel9RCnYrOKSHA4np6R4Cvsu/UJB0QCdPlBUcCGHsKqlMquWIKxamdSmBl/Tij/qoAuezVChuiJffoPL+VjE9qRDdXBBBJZn+ftvFb7C/J7B+I45RjGY/3H8g6GCA0BiQubxzM8VCGZBD03Gh2DWTs4AWu/ufs2vN5ZPKHpurTf/Jl4VP1dk0+ck2++qC4MXBKaIW68tdxtkNuHtzYl1pJVIyuEIhsrDMcWd+cV3s3ZmPbeCUixMBgIlu6unPQ1MHir9/Ur+1ZP5+Sev0HyYen8E8J74mgV1yx4wx0zrahjcK+T2I7+7R9wHAendfmcOqG0cUqDr8pGwLHxvJAu2PdwJmOibrNeSk8u0IOwz3LdFAmw8IkAAA2FRZK9yIhtEV6vfsa3j7wkE+buj13eI920b+X0+L7/ftkFIgNZqQkRYN2SW11ewWzd+T3xjXVdjBQO1OI4WwLwMzuE0ODChWfulFK3cRktGjXk2quDOYMKX2gnNATjtsIFB5i55VipCq9pWCXRenalg9ZyM0UnJw5XonTXurZ35w5OqIlQVXnPoKtwxqK5e1o2aaWYUnK3+vaUbbLMsH1ptDjZeZXB56h8TaX5lwt73cIj3kKmvx4HnEoSU77QB4suxH2pOrmDUK3XH9AsW6o/V1emPLliQPNbFd+lbF6iP1jlFbT4DRFtluRZXYu/sODLDSCHT42josbjiephckLsks6y8MK4OKzYnGrpQV2gjmmpAN4fD6BZ42YiFuInM4utbmnN9hYa47ykdrsK41yB3CAUupULg4WcTIExEI0K5VykuM11hW+V3wtJi/iYhq5ZV7Lk9d93fUu9Hk1tWWghvIZ9LUmyB2Mbk60Vsrl6PpiyypV+8yoHtBlwVYxkoRhIlKjyb1nnBx0+jIViW1BKyZAhC0fMlcRpBkwUvra+iOAqwMOotZfbfO5ctkWnwnuMw3+P3N9r1qDnuDsko+r217E88PL44yWV+Huq3Z3i9Em08WPmPzES/vI62bPZWhup7FvNdwe56iRQqbKW/nHnxFT1PqtgH9NmDHRkenxD0ptk64eoquNNmo1VdnZgt37WqOlBVVWrfD/lk4hCKyl32yiBpUK565L/3aKMCNjo0asoJl2z9Zmvno0gIFqamANRV4YhjVS4QWOmIViQsmC5AdQZOcs1mbhJWcSuBE6ZZyaqVKpibxCKYpU1AUFJLQJViaolaSWih5HuYYWbUCTq5BX9fbpytVM9QNuxAsx9lT3krVwmCK9c8q9Ee1Hc/XLmfPKghfNoZXYgB6ZoBBm4xLqoZDPR8CNxGR6S+CxWdKSk+UVR4orjkDKh++yf0J6rjl9HLCOIuSmDssGN4avLjjMukYcws4Jn5PB5l4Qk0zeNTo8U3L93u5dVR1HLXU+LpUnGdWMSPc+l0yxUTNc1s+lDaO7dX9+XyTLINMKeYKll7bs/5I+gm3CG1TOLFiEnf7/JxuYTY31BRrwlxm9atEAWVasKqVkg3fkVMrMiuqVVJJK6EpHbRLGwWmJvuXhAznuHcrPkxlyTKM9t17r9UBMVg4HGHAjdbsarCrmEa2SrqX3e2xRsRbpqgOKU42XV+7wI7WpD9ct4JF+Y6hkgDIQmCBMTSEPElZragqMWGHRvBRvqwSUEUaNji+0tMeSNuwv3wlsKv8NUi9+itPbmFPCj7cChbSyHXfBu5/e8dpFfBnPHIQtuBBo9nmtcWsOo83rb8xtf2XKZsTONs9ACNLcgGZP3I7WsBn6c0T3SQFmutfSR49cvsAcePILeRW4j8tvyf03cgO0AHD6lHVMlepBdUfJPjGHlv/q8T815PQvTHZfRSt/Ldkoz8N9yw/K0xoGf2PkrfRy3YRZH9FBiV7kk2g9ZFo91RYbbXrGANDePHR9NEI2OiO/BfqPlhyPnzUM8koYHLsoglLHM0hYFqlohZltJ7XLVYrOZyHKc32mFO7IFwsLuCWWu+zT33rzx/BOlBPvj93Cz/GMwSD73gR7KVtp7czf/IH/cDQPSD3pRjBgA2d0cgU92xuLx9MfhI/TlF6R9Llywc5W9bZBwt/6jnSMB+ldhS0svC6buEwtV0nLXGXALelufMnTs1oJxcXc7Uul1vFyabw2Rx2MCP5TNnKMdngCw4e35vfu6vJ1RMzBhNh6V/Y3hP+lH5YsZlwPt9ES3ju5yC1IoCw7NHxzyXx1xW3dHasjt7sB70s9tNjVFwJUAAErziD/6iVlMPPvlz/n3yl5Q++RB7HmqHKTe0wCO6iKKxQ8PHjMUKxiINgp+D8beyL+MzILUD1KhyTHhD1UNHL9V4RbW+rVYG7zIBu5mAS0zAZE0dM4jG3fO0+RwUZ3AH5/lRzkvjDB0uwy5yJGojzxlYHRs8oQHoxRe48rJjWKrIi3Wbrf2IN0EfGHw9YF/GRw1rKg6MxrbkN2P8iwEpscFTGjDwTWj801jSw+MBmtg82YSWFwODxAYPb6jBB6EWvxFzXgx8wfz50StZNCxLxklru7TXSkezdE6U13X/RjPgEgBnI78+mm/NL/xOv/f4g/5Y60+wGTLA6/0b5uhU/MFov0YMSHBVngYeO/aarOH3nOgNzJQU64c/cZV3dT2CVTUGu0ntMZLWDFmU2flNBIc7YDoS9zwE90yR1ieSJ6zpe2ogbk73vAd/uxy6v4q1WLmj04t8eMTgdzgccf8/jh8BGPX10M2VzsbR3+ELW07g8X9pud03j3PHUX4FgGFAAHrmqf/mdEbYMHk78rt9Ju337RMGMhxti5Fkw+1Bv+R5cVN+r++Q4sYoZt9woQPZ3eBOdLW+GWFDjVJoqjelDSOtFvpr6hSbwbZsu7iP3dzx3BupTuqlgg5lOMQhMxT4ABfX4G02gDS3nwHJGR6Qkx9iu/0Wl6TpCiqo+XtY08f/lvfJ3f12SHPWDVhg1VsnJO+Tu3FUpcZX9iQB9pCxblmRdj9QKOPWUGOsxqayBcR2hYC28MDmhux39axoRsthgJeyFA/I3JaxmvRDfcrhs/AK9CsVisgtZNpYxoP3wJ5m/LZ/a2PlYoi69g8sC3UvhTC5Uo/e2jKrdD7y7PPfmGwqGK7laQGSZOfU3Z4pAchZsDnTMpXQPOX8bmc3PofqZ0HuudJD7J3dzHUDXeRId0B6dQ5bIVU3rHj7wI8srdaCrp15i/7PYXy1f5EQQFDQMcUA6AQA5OlYOWXIV6bWAkvtd9yDMKW55Dz5K2l87/ZNS1vbti53awQNtWXYvAuuZrP31X7e8m3YmfVSZ6bjtvjP4mfhvzA/mc+an1kEhKOEywk3ED5FqCA0E1qdM87Djm3FEYUEiQeIU8QriJvW+zYGjZCcpMWkA7YTtgu267b7dqo4ijyO3ECOkOeSWxNPJV5KvJX4237H/tiBk1SpF+UblCrKZMp0ynxKh3/ef8p/yX/LjzleOF3Ws4t/4Chz4pAQoSjFKCmSJ7vJydInj8kbEhRctEZrb21a622zrdIaMGMSulDGQ3gS7+L/OIMlbCKEBLLAQUFAE1GlatrVpB5t0gE9q7iNmcpKzNpD9rS9Yu/aJ3bK5s1jXvNa3ii3+7GbPNN38F4/6QuecCEsLGV1lpylZ9lZLlZmClOdcF7P+zkdT7zJhS/EBnthy9hWdho7p4GG+mf5c3D+b9VJL9xrro2bxh33n77vVU7QTAqoIcxMvuBdTrNOEmKjPAnPyZu2zr0wzxIrrjZd8C/42RbZ5DTn2eaDfugJz7mi0XvDQLeNBHxqAeHqXw/29rjoT/N/Oah61wO/+GsNmw3HaQ34tABynYPFkf3CQBdMa36f6jDkfZ4qouJul8xL5GL/HvuK2GvEdvxVqGN+Jo1ogoTp8x2y+mHpDnQw6mjgcn7izVV/QUkHz7wr43f/GbZfApuunAskkb+E9hjS4akqUZSYNk7LJVsnPfr+Fe1Of2Hh6Xe73NfFSTDW9vSlWTOPw+HzGDMr30jFb8Bl0fUKUwh/nEAIvPk2u86SdONUb0Kj0y27LyZ7B/Lr4LVAMqxEZ/+Y0qpYQLWn7f4/Hzyz7OUnoPk/BlSzp3cPF3mNUuqMEiBnIq2o4r0sWO11MUQimmSN1hClbz0hE55zaU+CTKVQwLpB9KS2m1ET03lw3/Pau7olkFNIUwwRhLnVvkJbZ7Rb8F22f2XZi4+nX/x4RS8X9Ftzb1rTW5qDCMU2Jbzjuw0a218y9C3lwP8MkrxNhDRp8rG32GGHHXYi5d5lvRYGbHnwygbssGuIQMvoT7T7y8vHUE5zeDQa/xnXwhxiBDyXJDsmsekSUomoVa/M/A8WoCIbDeU0RdKNotkufNl64tKzWXbEV4d7ms16EnwmI26PF/mfXiBJPM2Ac3AHQHrqhlR58W70c5CytJlfJD/hfOZy04hUnzE6961lrZb13SCkZxv/EIhBLvYdwGX9OeD6km1Pa98OFtbU3Sd2/+8y5MrTNC5ZaEqyPzRXCQ1UfEqlpRk5XWUpaaNX8a5fnUFFzR7BMx2/Jp2Ghj2M34/S7p2MKNGN/FQMJ6mW+S21JTlKkqCjN8MLneZwAwSt7hh7vJMmz5uCz7U2kQE7npUEHbfDVWNQBUrkCL9XcXk4dPKBe/jGYA0AsSPrAlMtiDL47BM4TYgBHJPE3UKZoZWIVSBOlP4E+R1j41prHfhpRCzI37cjJ53dn47t8RUeiJHAIlVR8JOVr12iX+l9/5/rK25vjCwz8KFVPQmQ4u2fzQCcgRAjJGBBgBAZajUpIb3dcPC0rq5YK2pNw2y3F8eyVc9lRVkEpF4mBgAVAZLgnTEC534/78wRtealSUMOBBBt+pd9LvxUF5Jb2yLHNZoDiFSA/cMZuIteakeqBVJrbJDt+Ug6OkcSOwPdUOdPouRcfX3AeTKn1ZIsfuEoEdSniSQpIXqQj51yaYHT6wOXTF6XuPLslUPJPeuWZ3D7Dc3C1PdPxE68+sYUdGvDcrhUA9u/rtIz1mNT2UEP5Vsl+IexThNHWypTiXiBwwbffPJjYJeBEJVxNXJ/aS8bVyQYP57xMmc3FLAkwo81KkVQpK2v3r+ZoOreTPiXlwCNx/7T1hToUb1dhGkZMhr10afrg7fCp6EJyJouUPc2KdYCj6lNiJYDQZSPnKiP8qBemh6JVKbHfnd+WBe99/+evRDtFX0R31OT5gtzU7bsoEaPrQv+Xc4J4nSFMlAM3gytfgkIWbc1TeN4LgHHfv4MAsCqSl7iSx9z9xyNyTOptt3cYCd/M1o9stwtGq/2XziaFlJSpWDI71+NGC0roFpRRxxpNDwFPILbJnA23Y9lNdSFR8U9j29FYkWWU60Co68mMfcNdrRZ6ddhaoOCi2+7O6IFXCfO7Qkl9qyJ+biP+Mhykd1GjcvkEaJvaVycocryb+iIRsIAL6wTTYwGbX4De+1sq9b+XGgaMK2C6eBaiwa540+Fbk6S9SWOSwyhZP/9pD8afqqp+PdaXw5xh0B+6AyDLrfVP18Mg7GHN+zq44NsyMxfnQOWqz/i7r6r5GzjRkDvVhyyTu67vbFjSPQZxSJLw2CnTBz+NKxjuM1dQiZ6YWPkZJv9HyBbmiygWH7CEIl3ii5tGE7o9Lpf+UNzM1RVICKa35800FYnwUSQFsgfrDMan+ywl/Vl0PdFT9Pud8/DpvNHHeWEClBQ3okAdAJiCFhrMmPrJBtOy3QDbwbkBlNfpWoEJAbMbLxJsYo+zFZRdanVLVCDgtlhDjwXgbwNQXCngouWur1koTTeAo6+Fk5/ltGiIHV0jL1RId0r5XBEMVTp/qsPmK4iSMhA1NG/Evk90BupmvJPELgAY3Y4CwirEQi/LzjlK1GqpS5gsLRQArnr2SnVEE9FW9S5HeZWfwswnfV/7os5rs64ORKuLkxixaQSgo38rnyh6+IHpYqUtXBNlkeibSOZhmOyhlpRSKcnTalCJU3FsAku3CrjKEanzMoVLYnSxcLrL20tITxTdU3M/GOrKd6mtsKQDeIyHgvALYWJcZe6jn64EAU6AoQrCuLFi/BlQTkfxMvlsXSIjMIYC0uYZrawDQ/FmfRDkQTZoYrcwusFTYVaHwmM8wvbjvnGUejgPvb7jyrgLhbzYXRiGCNhDsfvZ90IfPy1TUxUPxPz7eUf+KsQlg1/2qC8FjzxO3Y0H6hwLpw91AdzGiFxtLF4IR4v0y4C54hY1Tglm50shcipYiEGYPuHUwtoTHX9CjK3VofhBM5hSpa/axgTIWxLK6kqv7ag3G1LTrLZkpLp23P0BYI2KS/CSFtBe0CobYDI1r2XlX4uO0qFvKhYArQKo37VU1VIVhA2j/kypDy/YlrHAZotA6S38CC9sPRRaD4uAtWcGcdRmSpjDLoPzQ4gHOXb6CgiSiTdSwSZXVvcfmPS36tb+YGnwQvJfiEoqfpgA4cZ1AOfWYujA5JrSdTQUXGZBZFDi/lPRu/NfYhFn6BAOcsjmzPGzKFqrnbX8Wzmox8/XPaun165jimOGRfQojxqxzA0RYy8nBkvWthT37wtBnPrVOxjw3W4bfoFVUxuLOLtQGc851aueD5cqnd6WomTWaIspzpgSlcuped0djw7dpNlZjvrv3LkTulwUHmUvG62Na324V81atcSVevFXq+e1EAiE2waNPzQL3EKCHtnQLo93aXyKnJXIO3XvdCVY5vbbPX1FlzNd16j5RJ+tfWDLcoiL5gIU5l1Ar0nhX4DgjJW+qG8b6L2CkJ/E0guqMsl1CRxE2iqnAxUm5jkC5llMFAIMIugl2+Hh6oaGlXuvHn3x5nlALzUrY6muDGjAUmppB10SvxD2S2ZHijcW4XAPHm3aLyJnFfJJa8JPWAJzZg+o8YCClYz0tXa/Q319XXQlBlJhkPoldFzEd4S2WQVzPGY7t/mhnT40twn6DZXMutCc80FLFeTX/4powLpmamYxbJRjep+e+33GPJYGQrTXZoF5LL304sfPP5ksq/T5FAR8Bljcs0v1C/HA1UulIrLWCnXGIWnJzjEpjjya+crta/IgEIaRnyKqcQe/WcdU4iaClHB1jOoQtP5Jino+v0AQGf9/SA1l9OVsCqKriuM1jFw9mgs7P+JviTSQiJLPXdToNJtBcFIJfBem03dHJmGBc426SAxERSrcyQ2YWN79YFR/RewgUSU/o74cejFP2e1POgcvwaYZy0wxoLbMHLlyRnEiLgJcAL+ZGnh+t3qmsri0sLC4qLsQFZ29iFTCTPPUozOqtywIjV0oyBhZUillkq+GBe4btuUNZID2xJlpVUFo7yOeLN5vbWHNdNWHnJeQz8lrK4GQsT5GSf97JmEOo7riPF/ftdYf/xQs+F0+9Xi40s+QKJ6D4LOStvK+w7aODWhlk1Q9dLpEBFx9HyzQiPzotRe4/Vx0cgrDeN90RW6YhVUYyDm8V4dcCSZ9qQHC699tzKY5tHn2NzlIdLeAm03ZJYrUZq5W0dQw388OFQihBwBgvLOgfZPn1zPdese256Nm5Jp9VgnjtVVfUljQ2NQD0pWOyOHdp3Oc0Fle7Y7RbkSej+ZGZd7ZsaJrDG1ob6qqmEhsR1bh53T/c8ulmZ8rlwj7yQczyUvI11p4lLVqKk1KwVnhBAQciLhVVqW1VnQWAQYphaJOCS3HXvVtuuTPPCgje1gSBqpShlXxXBLK/jX4T3DN/1CLpdmkSThxMRnbY1nP5cuhYvvQl1Jo2hZqPNsg0xxMCmp1hpocuw2zIyJlRQgYnZssNk9bs5HLzP7FZZJ7ZSrtQ2p9dT6GZbERXtSJJZIzk127NBQgyYUELxdZPB8kxs3LVysUX5vhsMRj0eiIIPd7qLjO4oWtVV6BohFpn+5XlkRXNom4rD5XLrZqmyEkq+L/oeuVmUIF3mrcWPH+cGWq9PqFC01GZRfjjcYPI3PNBuMYk+mFFKZNZtNfrru3n6kv7FThMea0SQR9LbcrTTGEv1WzZfHUMsFN6f8u+oJ0YM1IZ6xvL4N06dFsBduqWqiz7ATSxhbGENosMC6af9f46+mnh9NAr+1nKzsA+Nquw0PeWDWzE/7mI13TYe2FbZbJ/3doBMyqEWRCMBLj4wBcpqMN3kvAr7OuE/aKjSp5nugkDQ6ueUBs31cMMeXmoAxGv9N7/93JvTSxbu6F2ZZ1mcGItMi9nmPr6K2dbLGmobYuH6ymoMjdNb/IudMACGI4G0A15zRmc41MG01asn7DazfwcpDsevo+6Uyb/BMUflAUCG1kYUe8ILKZTKD8e4CooKixWIVMG3Ul6hmknBBq3LSJZ69PT8C8CNAZJWJo5lFVcGwUQgtSgUIYzi/rQgRpU5oY6pXDba7DMy4/Zy3fSTQnhL4qZ85xoRAgjBCmsSrSJvpwFnSmNFK9uveDMVn9xxtnpC5W2+GdjCCYGm8eKcbUBY541lex1VvjmgKPXUDFVZzjWltWvu5SDTtxg5Kk2siM58r+ogqKb8cw3Zas2A9f7Ccr830EhCx6Ljfm1dTy6I0Kmjgg4+hfXN+GympcEcOh/vWvXstlY2NZqE6F6Y1IuS2Y98pSJah988yijiUGOXTJ666JY2IzuErO/JV1saXWVKhJKcm2rapEYOU2SOxt9dNqDuzyCcw6c1zRBPqi1xw9ps788brzzw1z7ioPF1Zo6gKrcZbKGaTPrQfWbpKd5GNr8UVpfccopytB+F7jfPcdLCwTWxmo4XfZHIG42+Ye7SObZ4T1X0iX252Rq7DqIZYyoJYa0fZ8c7kYCOyKawbk7A3FiRg2rXzR+kOkSphCfeyEsK2qdAK07x4q5S0cJxK+0zt9mVMnlRYkKTXqpTQSGNNRSt/alZIU1xOyJ4TB0pmbdXCcikcpVxqBPw68CJV+kqLEnWhmSBGYPzuhVqaHF7AEmFZ1RaOH0UD//a5Db/8wV4R74V9EYhnEXTlXBhsBoK8DW0tHJkuE7FOshjiyBT4H/4Wd1Eild7JFeiOKVNo1WqRSMoefvmKzoHxuZLldxwtLla8cimm4ikjUgFamSUOwcXcnqKxpIcfPrQpAexrq28mURgTbVhuj5FuBUMT4tXCK2d37qQ43e2Vg8QJuWviXGgmuuSE/LZr3gJKNjnKE3mJNMEqiEId4TvuUq/yTsZQxqXuddud3jWPn8rUjYRsLJXArGdO/TC5SqJWgDIzkVZAvoK7LfUcgjGxqJlga1/IdfLjhtY3tTk6lZziHyCadpMyIBdkx55bGUSQAS73lln9XE75cw7s/bDzof1C4UaOKpC0jI21PNbSWOkpVgCufw8YaXja49SMqRGZLJFPOWSJHg/8DInYn1PwMXuKONlUAF3k9mMEBSQodl1QNDax919v0grT945/L6BFRwD3pLZP1MfKpbUxigaGbQR6XeQ/HEQMH8RCqlCRiI4eL5omtvBehTYhoLckOweahi22sQE2Ed/jdSeteJnS6YBhW/kahcZsoZgTIuajJl9mZQfacUYs4WVbjGIATa8kA6BRNJ2oGfQoHw+VxRlN2VjP1SGybFqy8KgfHRm5Ck3UsKInXdYhQQ+KmGrTAWLtRezEBJcdqpDcKOWRHqVpht4BT5KKyxPhryni9xUalsfdlCRINW6cwzWTn23ll7siuYjMHZEDGTvyhqA3N0TXboHbN1Ao7PAaVYy8XIyouJeecMUdF15lrESXuQSlWQGtiU2FEIMha0cpu6QSQxIUCUXOl5aqEkv/6Otm4wrlTYJHsi66BVTmx3tg8H+5WQKviXTdSDY7UFyCRaUSsGKHoEheLabUOgGjOwcY1lptWapS9RONJ6JBZBsRgUYRgRABWzcJSS5wtkzFNsNAeHuD4LvxwP/KOGcXHBaZP/kC7IOR214hSmlqbjzdy7Ajz/E2hU8rDEm+8T2mZjdB2uslRkymWC2KQL/qHr5kSMZGpbWwUMqyXem9Cq4XTmbjm+QO2cSXIVDlOeshno3wOHQ+hzJsy+u4a4ij9AkxNTI5ynpVVgyfxh2hBoatiFZNFCWqZJqSE170bm+1VSAPGfUEtF4LOkMnozgFqRuqjguf/f0r7RMBFSiXFhnPDijrA7mnMgZCBYZBepT3z9OL6IM7GJDl0pOFz03Za/U1inxQYVXOW1TF0zC72KmM4o2YN4D7o7jYCn6L8SA3ngfJpTJX1V6pSg1OFyXoUIwoRx2ByFYC0GKj7505u5l/FeQ3Z9+DYEtXyQzOKnGpEc2gy+WH6IlU2noq5rhVPLLXpsJka5459SMPomMw4vnoLU2cDruXtxOWRk7eQ8FQkL8d+p6PXYtN0f2G/FUNoGK4WDgAyGCHYsTtqWeNqTh8u5AukQdMa7652jdgyt3tuQ+sZW67iBwU20p5+aGHmxRyg9pAWV95R+PrrNA6fYECAVJUIAEWFGPAZ+kmIpV+EPO8BE//X0wwLu5LGqOUhHg4yltVgWloDThVng0F7ZT6ehhXVlBoZqqh7astcUxLnIGWSAYjZpFbEeE5v5gDLNZ+pZJHLLJRYaglmfHcERcbT8an9Rn3e/EXW3PvY8bcVt5OQLlE/QQwLTfc6OSKi6EN0YSKlILpLrgOHINj88tcm7JkBiySsUhtrihYfrerstqoJRY1wgSirr2kLxYyzA0twGLh+x/TuQsX2Ww8bHtMwITchCQdvW4/zPzficMyoIegj73F0W8lxgHRdpsf3JR81Q3L7KgTRDkk1qwKQ409jWIYGUfbZSZUDYF8+QKQTsGl3eChkZ+zUYAzKKmyphPXXBpb/Wb+RllPuCNdYinHUMEvVonAcwFZkIhIuQ3+ccj3Oi+ES0B5gXFlrQOxIBzXYcixCL07nrNSE5k5LRMdkli1T5Ybk6FgsPSNe5dnwDkYPyIYBAdsrAyOiEhZOg8IyKMQjN6LI5RaT22QPVepWOywyqBGr/bP7p1zWdqBP4/yNs654KpNOvZ9y3DarfLQvpY7FpwLrvna8AtyDUhviWw/KQNeAD875c1VKeDlDZjc38r7HMTdYrN3TV+DLHgB/AeqWRE5uQuTyS9B69LRoSaw+5Teb4C/nHhvySLYIw97YeR7aYK9ATB8bhtU22NFx4ydq7KgWvpXzx2c3e0wrtp7AYhukXvwk4y0ZZwXnjOVpJZkwHNgV7S79nEPdRPmD6P8T17o0PWQsGcx6kXiiOdFdWf4lbKLyv3JJiB4FZh5NwuadhxDFhxJgEATVp7WHXCGQgEmIYIhR+88rRjhmMR0FTfPuDteIftQOZ/SbRPxeEkKPimse1b78TYBj0gZi+VyMV5HE93sNBze3vIfGDdnIgkh5NQYpJWlezf3uFEJsiY2mxoOruUBc3RWVo4PZX6vwsp9Ev9wN0gHwFCrjUVxvkpQu7OxLCUxqNIypUkCkzTRsHqpd2m3HxHZBhElZWowxrgyKzRcA45Bkun0bakGCoixNXgzlTVXoKsXC+BhOTQLYYRgOtpjuPWv76TUIs1qHl0aJJrPeE9uWEnW/YljsLTfgK/XtZ6DIOngdAhw5D5IXQfIVldZXGmRFzp1bCBE3BeptMC+GeQvxcBq4eLvAqtnt7Y1NPjJx1RP+s+sOilc3faGEfS5H/w7JRVqOc3jaXEgHFk9vckCBn7wzX4FdT6+tGle7N19NBLP4K/9tp4ku1A5TC1Gh5EAXfbuKJeE2kjnSElWchGOEmSuST80Ql5MvZz1JHqjKo1UJmD2+F+8lND7WRIV7EyoupAuYC+laVeBZE6WEj5eC8r20jnqEHV5v4PetbO4qISXSRaW8RLJsPSjF80ydLVK079ZtcrZvrRzGaF7RXWJlmY9nqV7PMOTGc8pvI3XsmRDlxAPSBgNcARus3lGGxA9bHmYEjC0suNy3DYgOFYHrgse//714hwD0F5000piAVVASh8DCx5/4kc3RASsdilfYEH7gpTCf22jpMYrKR0QE6IlYHBYVQSNkmxqRk+7Ms3zEFnT+Dj0mqyZ9nvOKDR4yEOYch8jSFasa3Vdk0ZaisiSBKalG5IoMBTdGEGsaWhNtdmUBYFj7zmSbCIqKaGa0/WDcZSqOgcCHE61GXLXo1ITDQuhhcpuh0Qmdz7sABnd+Hn2eWEkOGeu4PsgHb2R5Odn4ATLWrhKk0kZrdxj4DNjKUyEiCNiKcclfwPAX4l52EVaGAa6zcrkojYcktDWnC8C6WeuLV4fZV2fesz70FgbE7tLhnnTdOpbcyZGoif59A9unmaT0ZXG1oxS7xkZfW0Wpt84Mldx8565UGM7dm/FGMDvkQ5XOx/ux7Yu/H8X4WIdFx6huEEBcNtsDUc/vZDz/7809Dn6HCYKp1YZ1Tj5vSLp0ObT1ES0WCyREZI8w7XIV7fktAbZULWxV/Fxw7bF7e2DUrgPxyOQoPgMadWVFUnigUwknSnxvMqhSfk1mYW/rjFEOlQ6qVzGIXSgIRdK8uPb8gYZuhlRU2aorv5le0Rrctc0YajQKKOONaD+LhzyPlenNcsdQaE9e+R5KbWy9tW/THablLMikcgEX4qcRwFD9eKhqoVQGEJ+vN6kEvoiVkSBOsXrPfizHE6sZV1d3am01OsFAYsGtrGopflBxd2ezyq7+BGdF2KfSeIX/Mb607QPjs6rjHdIjxxSndDhInRwwaD+KeigTdKA5HhdQWsEFlqcUut1dyq3n5pbbyTtb86c6uh7f8u1A1JAHfSB8nO9fwOgIUJ/8vKzYHxB+EsQM4S78jQB/vc4+Td7sUHXx18CKEvkVg5Lrx2U3XT/tR/9o8hGEKZYxE+mqDTdz4+P51NrNX7vTCY+yjGf3qzKIrm2uqk30KWl6cSDACAByGBBMUwrfdmQIAjN439HXBi/xksNgDLvz2vh+DXai25Bepp9NOv7WLL/Lkd7k17ITjtZf9XsG3fMDQF6/waU9APmJNkoPQAa6jGjvB087Kaem3ai0pGyBnt4O7OmpDg0utCfV/hcGUj0TymAbXzP13w9sW+9x294TD+XwfrIyWewdOkNZ0JIvGoaimXHMmuVMpNKfI5cFH2yfMPIYF5ySP1mMOgAyp4nkLCoIWrOy/tUOev3y58x48/mv1/I1PJsEGUStZotjqsvedvMmYB6ECACNRgiQYAS6ruJ+UDwSPhSnsdlsbuyAhifjwXq6wPIsNTo2NiPMxnRbzSy0zsKCKQ3VasZt2vgHg00A3qKdJslS/cgBa+3AAkmnO9NehcPGOcO6j8oYj69DIoseufLS9qde+ix82duuKxAmxE8c13b14xPh3nN6iR4cwqUzaEXFIzGIuXHOf2ebrVMLvQ8s2s4uojHXIeztUyXacmBLrpYF7xmXd1XDse4QVIqCzTtXit3+VyJLu9QX7srTpt0i3F0fLbDg35u5uILO3U3fTD0uYHznNWMv8wEoT3ZzmY3NFODtqG8A5bVGWKa4owQceb7CUDQ0fEdENtBY3jnmzmJ5Apgt4GXf1T+2kxjmBpNkbv7RAS1IUFVLYaCUKhAjdGSmKIrzAqGgun08v8eUhuhWSmFmqr8lUJ5QxUKUR6b2jfcjXXUXkgeWUSQpnZaPsZQSfYvFZ2ifBK55+rljqCWrUh1UrVYiIs2z7BHpUJlNOK24xRrG7318zJJGGkpkBVkEkE6lCm06us16uxTLjEh1u97DbE3GjsgHRpdohvb4HsfDfEp8m839Rs8lx32JufJUShXtcVJWqbwDP5eWabAwet15pCSGFYeZ5JZMPcy430EHyhQuv8eOH/uTHT/l/DmFwBf/FLWA/DDiZl225a3uis8HwE8FACBb+ZhOUeuBLOegXckX8KS1BeE24W6DJjvD6Z7CvcoO1uWzvsTNm+JMAEJi66jxw2hELRuIMaDFCc0pR9PoxsLFwmuPJn01AlMyzKYGAZ2ZtbVVQ8uRiFM/kI3cVSKqi8KheqfqOahoG4ib/zK6mHPMyYGVsvB6lNQCQx8UPRo5B1pJBMVmhS4xEcoRrbAvGxCzXcnixOHGSQaOa7AicAq2K2mp5UFMxUkuM40FwjCQe6IZCrICRYfz2sEWhN3qMkgga4KygtTroz+l2nJI09zXRcn8dcyqierRFYb82DdIhtbObA2cDNezkxlDNAFfmiAJKiBAITAY3enizriPSiFvExkzZt5ZhpLmlyVUvK8xbReeEU0zo3CNZrlhK3WPsXbDWJ5t3R7wDPszsDc4/PExHrZoxG+8dxPWw5BDdk8T7g4PXydiSrwxY6InQHEN7SUuzrgbAzkEWjKuTHRnsXcIbdwYdB/sPDWaoxkV78ppTAtrlAFVUhaYCP3ulRC7e3lkrl53XLkQ02HrSCyHMQeHHsvR1Q+rGLBOjj6NrSp7KUS6BJqQAXMTc1LoRm6Uu/ye7eXzV2JoN17LTLTukooXADin0jY+YTvZWAaHAVMfnd+Y3cYCBHZAVUq2JMjqhMAbxFIXx8EJMk2SOyLjBByw2br41mv4CSBW3IpY1KS/w4rGXkgbJiSTqcjZq7Ik8GTg+EMsyKelEeV3P4EQnGcfsCTcjrhgU6dhFM0uxUOCfksnKbRznCGnJXhLEUfhHMo9IXzhJrDBRy14QoqrnAlKlPCVcT4rJpyMPIaVGBLLV4zQbM8M00wVZNJfJo05D2nq1MHkykwwTFlXVncnGMuwyaQtbRrCOcqFjd4R0iUL1PnNTGIwR6RolAE4WPM8lpWuQiUYuWzzMBLqCKENba1hWuyxD4yYgYXK2tJnXWa1StrLlKUaI7NmJilsMXpGrSUq2KVeWi6GUS2UMHOwjY47evoNAHFAnKOqJK+wCsVmVLBs+CyecVEjmrUtWUUygXqKsqyoGRaTE58UuHmDLOQ4C3At6xgQKW5QZOw6ywTWUxyJmYVonP+FGFTEILmcw+bx6qedhjhSF5QfCW7D7MkgXb7g+NlE60wyUof0dIJ07vLoM4+BxxkZBLP7JDDjjgKC/5bQt3+enbHHNfgpI+tslqiB5Ikf7OozCmn9brPSOWSxu2+UbI1BWxye92v+VEOnxa57vGLYFE77RvQu50102xzQuAoRSGK8U2mPrxzlZpngYXm+8kia5R5qFyFSm+rUm2xVm2WqBEyWq0+W43xne9xv9WV/o2i/jeWkIYsviQlkJSEkpaMZCUXO07c0HjxEyRMlDhJ0uKSJU+RMlXqNLbrt9RQtOnSw8uYjNhiaSKzDIHrqfzsH29i4FGQHlPxWNZaJxONkF2N5+H1r/+st8FGm/zpLzvtQiSgTQynesO73vGeDuPc0WkHskzwuq5gmPztsUcoKMl9aqkJMmJBkcnZSsheYkkll5IjZ6m5fCDL+8657LwLepL2dVLkN+EgXOgXHYpaQdQytUh2bmclzh490OY4LUvL6wJpzZz75duK2mi2LMKX+naYW/H5htbJaM79dI3Ehs7gaM9eZ0QreiGBNudCwp5Fp+DkW+TLUHNemogEvl8qJ6WZSq8QKVR9oeqniBRd8vEogSYCRYdKoZlCIdBJh6pDodDM58rTxG5GeWnMcjdE7eMeHK7tJYUbuqEFPgEcenRii3T0wpyuQZncn720tLj6HI4H85qmHPYrkjTxQndbl6kNBq6THdjIh7jM/fVm3G9NIC+l1oZzQWTbyYJ5zErL0vqRHnCVsg8QpwmPbg/SNlHWUotv4ssVuggAAAA=") format("woff2");
+}
+:root{color-scheme:dark;--ink:#080a10;--sup:#121725;--riga:#2a3247;--txt:#f1f1ea;--ten:#a9b1c4;--gia:#ffd95a;--blu:#6f8cff;--elet:#2b45e8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--txt);font:17px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+section,footer{padding:clamp(56px,9vw,132px) max(5vw,18px);scroll-margin-top:0}
+.in{max-width:1200px;margin-inline:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+h2{font-size:clamp(2rem,5.4vw,4.1rem);line-height:1.02;font-weight:640;letter-spacing:-.022em;text-wrap:balance;max-width:17ch}
+h3{font-size:1.3rem;line-height:1.2;font-weight:640}
+.guida{max-width:58ch;margin-top:18px;font-size:clamp(1.06rem,1.5vw,1.25rem);line-height:1.5}
+a{color:inherit}img{display:block;max-width:100%}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gia);outline-offset:3px}
+.tasto{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 26px;border:0;background:var(--gia);color:#14120a;font-weight:640;text-decoration:none;cursor:pointer;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.tasto:hover{background:#ffe78f}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+/* iPhone: 71,5 x 149,6 mm */
+.iph{position:relative;container-type:inline-size;border-radius:calc(var(--k)*15.5);--k:1cqw}
+.iph.v{aspect-ratio:71.5/149.6}.iph.o{aspect-ratio:149.6/71.5}
+.iph .ve{position:absolute;inset:0;--u:calc(100cqw/360);border-radius:calc(var(--u)*60);padding:calc(var(--u)*11);background:#05060a;box-shadow:inset 0 0 0 calc(var(--u)*4) #b9b3a8,inset 0 0 0 calc(var(--u)*5.5) #4a4844,0 30px 70px rgba(0,0,0,.55)}
+.iph.o .ve{--u:calc(100cqw/753)}
+.isola{position:absolute;background:#000;border-radius:99px;left:50%;top:calc(var(--u)*24);width:calc(var(--u)*98);height:calc(var(--u)*29);transform:translateX(-50%)}
+.o>.ve>.isola{left:auto;right:calc(var(--u)*24);top:50%;width:calc(var(--u)*29);height:calc(var(--u)*98);transform:translateY(-50%)}
+.ui{position:relative;width:100%;height:100%;overflow:hidden;background:linear-gradient(180deg,#141b2b,#0b0f19);border-radius:calc(var(--u)*49);color:#f6f4ec;line-height:1.1;display:grid}
+.ui p,.ui ul{margin:0;padding:0}
+.ui .st{display:flex;align-items:center;gap:calc(var(--u)*8);font-size:calc(var(--u)*17);color:#b9c1d3}.ui .st i{width:calc(var(--u)*10);height:calc(var(--u)*10);border-radius:50%;background:var(--gia)}
+.ui .ft{width:100%;height:100%;object-fit:cover;border-radius:calc(var(--u)*26)}
+.ui .tx b{display:block;font-size:calc(var(--u)*41);font-weight:680;letter-spacing:-.025em}.ui .tx span{display:block;font-size:calc(var(--u)*25);margin-top:calc(var(--u)*6);color:#d9deea}.ui .tx small{display:block;font-size:calc(var(--u)*18);margin-top:calc(var(--u)*10);color:var(--gia)}
+.ui .ba{height:calc(var(--u)*6);background:#303950;margin-top:calc(var(--u)*14);border-radius:9px;overflow:hidden}.ui .ba u{display:block;height:100%;background:var(--gia);transform-origin:left}
+.ui .re{list-style:none;display:flex;gap:calc(var(--u)*14)}.ui .re li{display:grid;justify-items:center;gap:calc(var(--u)*5);font-size:calc(var(--u)*16);color:#c4cbd9}.ui .re img{width:calc(var(--u)*62);height:calc(var(--u)*62);border-radius:50%;object-fit:cover;object-position:top}
+.ui.v{padding:calc(var(--u)*56) calc(var(--u)*17) calc(var(--u)*24);grid-template-rows:auto minmax(0,1fr) auto calc(var(--u)*86);gap:calc(var(--u)*13)}.ui.v .st{justify-content:center}
+.ui.o{padding:calc(var(--u)*20) calc(var(--u)*66) calc(var(--u)*20) calc(var(--u)*22);grid-template-columns:calc(var(--u)*268) minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:calc(var(--u)*8) calc(var(--u)*24)}
+.ui.o .ft{grid-row:1/4;grid-column:1}.ui.o .st,.ui.o .tx,.ui.o .re{grid-column:2}.ui.o .st{grid-row:1}.ui.o .tx{grid-row:2;align-self:center}.ui.o .re{grid-row:3}.ui.o .re li{display:flex;align-items:center;gap:calc(var(--u)*7)}.ui.o .re img{width:calc(var(--u)*46);height:calc(var(--u)*46)}
+
+.palco{position:relative;overflow:hidden;background:#05060a url(img/largo-casa.webp) center bottom/cover;height:max(min(calc(100svh - 104px),62.5vw),50vw)}
+@media(max-aspect-ratio:72/100){.palco{height:auto;aspect-ratio:9/14;background-image:url(img/alto-casa.webp)}}
+.palco>canvas{position:absolute;inset:0;width:100%;height:100%}
+.palco header{position:absolute;z-index:6;inset:0 0 auto;display:flex;gap:10px 28px;align-items:center;justify-content:space-between;padding:14px max(4vw,18px);background:linear-gradient(180deg,rgba(5,6,10,.82),transparent)}
+.palco header b{font-size:1.65rem;font-weight:760;letter-spacing:-.03em;color:var(--gia)}
+nav{display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{flex:none;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.tv{position:absolute;left:0;top:0;width:1000px;height:562px;transform-origin:0 0;overflow:hidden;background:#000;visibility:hidden}
+.tv>*{position:absolute;inset:0}.tv .in4{display:grid;grid-template-columns:repeat(4,1fr)}.tv .in4 img{width:100%;height:318px;object-fit:cover;object-position:50% 12%;filter:saturate(.8) contrast(1.06)}
+.tv .in4::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,26,0) 34%,#060a1a 57%)}
+.tv h1{inset:auto 0 18px;text-align:center;font-size:124px;line-height:.95;font-weight:680;letter-spacing:-.035em;color:#fff}.tv h1 span{display:block}
+.tv .ripresa{opacity:0;overflow:hidden}.tv .ripresa img{width:100%;height:100%;object-fit:cover;filter:contrast(1.08) saturate(.86) brightness(.94)}
+.tv .ripresa::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(8,40,66,.34),transparent 45%,rgba(255,150,50,.16)),linear-gradient(#000 0 8%,transparent 8% 92%,#000 92%);mix-blend-mode:normal}
+.viva .tv{visibility:visible}
+.mov{position:absolute;left:0;top:0;width:360px;height:753px;transform-origin:0 0;visibility:hidden}.viva .mov{visibility:visible}
+.mov .iph{width:360px;height:753px}.mov .oriz{position:absolute;left:-196.5px;top:196.5px;width:753px;height:360px;transform:rotate(-90deg)}.mov .oriz .ui{--u:calc(733px/731);position:absolute;left:11px;top:11px;width:731px;height:338px}
+.mov .isola{z-index:3}
+.attesa{position:absolute;inset:11px;border-radius:49px;display:grid;place-content:center;justify-items:center;gap:22px;text-align:center;background:radial-gradient(circle at 50% 46%,#2c3f78,#121a33 62%,#0c1122);font-size:34px;line-height:1.25;color:#cdd4e2;padding:0 34px}
+.attesa div{display:flex;gap:10px;align-items:center;height:120px}.attesa div i{width:11px;height:100%;border-radius:9px;background:var(--gia);transform:scaleY(.15)}
+.parola{position:absolute;left:0;top:0;z-index:4;font-weight:720;font-size:44px;color:var(--gia);opacity:0;white-space:nowrap;text-shadow:0 2px 14px #000}
+.battuta{position:absolute;z-index:5;left:50%;bottom:clamp(14px,3.4%,34px);transform:translateX(-50%);width:max-content;max-width:min(92%,760px);padding:7px 18px;background:rgba(4,5,10,.82);font-size:clamp(1.12rem,2vw,1.8rem);line-height:1.25;text-align:center}.battuta:empty{display:none}
+.battuta mark{background:none;color:inherit;transition:color .15s}.battuta .ora{background:var(--gia);color:#14120a;padding:0 .18em}
+.invito{position:absolute;z-index:5;inset:auto 0 0;padding:70px 18px clamp(18px,3.4vh,34px);display:grid;justify-items:center;gap:14px;text-align:center;background:linear-gradient(transparent,rgba(5,6,10,.9) 46%)}
+.invito p{max-width:44ch;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.38;text-wrap:balance}
+.invito[hidden]{display:none}
+.regia{background:var(--ink);padding:14px max(4vw,18px);display:grid;grid-template-columns:auto minmax(120px,1fr) minmax(250px,1.35fr) auto;gap:10px 26px;align-items:center;border-top:1px solid var(--riga)}
+.regia .tasto{min-width:122px}.regia output{line-height:1.35;color:#dfe3ec}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--gia);cursor:pointer}
+.scelte{display:flex;gap:10px 18px;flex-wrap:wrap}fieldset{border:0;margin:0;padding:0}legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.scelta{display:inline-flex;border:1px solid var(--riga)}.scelta label{cursor:pointer;position:relative}.scelta input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.scelta span{display:flex;align-items:center;min-height:44px;padding:0 13px}.scelta input:checked+span{background:var(--gia);color:#14120a;font-weight:640}.scelta input:focus-visible+span{outline:3px solid var(--txt);outline-offset:2px}
+@media(max-width:1180px){.regia{grid-template-columns:auto minmax(0,1fr)}.regia output{grid-column:1/-1;order:3;min-height:2.7em}.scelte{grid-column:1/-1;order:4}}
+@media(max-width:700px){.palco header{flex-wrap:wrap;padding:10px 18px 0}.palco header nav{width:100%;gap:20px;font-size:1rem}.invito{gap:12px;padding-bottom:20px}}
+</style>
+<div class="palco" id="inizio">
+<canvas id="stanza" aria-hidden="true"></canvas>
+<div class="tv" id="tv"><div class="in4"><img alt="" src="img/marco.webp"><img alt="" src="img/vera.webp"><img alt="" src="img/nino.webp"><img alt="" src="img/irene.webp"></div><h1><span>Senti un nome.</span><span>Vedi chi è.</span></h1><div class="ripresa" aria-hidden="true"><img alt="" id="attore" src="img/nino-tv.webp"></div></div>
+<div class="mov" id="mov" aria-hidden="true"><div class="iph v"><div class="ve"><div class="ui v"><p class="st"><i></i><span>Sincronizzato, 12:06</span></p><img class="ft" alt="Foto di Marco Valenti" src="img/marco.webp"><div class="tx"><b>Marco Valenti</b><span>Dario Selmi</span><small>Nominato come «Marco»</small><div class="ba"><u style="transform:scaleX(0.8)"></u></div></div><ul class="re"><li><img alt="" src="img/nino.webp"><span>Nino</span></li><li><img alt="" src="img/irene.webp"><span>Irene</span></li></ul></div><div class="oriz"><div class="ui o"><p class="st"><i></i><span>Sincronizzato, 12:06</span></p><img class="ft" alt="Foto di Marco Valenti" src="img/marco.webp"><div class="tx"><b>Marco Valenti</b><span>Dario Selmi</span><small>Nominato come «Marco»</small><div class="ba"><u style="transform:scaleX(0.8)"></u></div></div><ul class="re"><li><img alt="" src="img/nino.webp"><span>Nino</span></li><li><img alt="" src="img/irene.webp"><span>Irene</span></li></ul></div></div><div class="attesa"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>In ascolto</p></div><div class="isola"></div></div></div></div>
+<canvas id="effetti" aria-hidden="true"></canvas>
+<span class="parola" id="parola" aria-hidden="true"></span>
+<header><b>ChiÈ</b><nav aria-label="Sezioni"><a href="#funziona">Come funziona</a><a href="#lingue">Lingue</a><a href="#scheda">Scheda</a><a href="#nomi">Nomi</a><a href="#impostazioni">Impostazioni</a><a href="#iniziare">Per iniziare</a></nav></header>
+<p class="battuta" id="battuta"></p>
+<div class="invito" id="invito"><p>L’app per iPhone che guarda il film con te: appena qualcuno viene nominato, vibra e ti mostra il suo volto.</p><button class="tasto" type="button" id="via">Guarda la scena</button></div>
+</div>
+<div class="regia"><button class="tasto" type="button" id="play">Avvia</button><input type="range" id="tempo" min="0" max="37" step="0.1" value="0" aria-label="Punto della scena"><output id="nota">Scena inventata, tempi accorciati. Tu sei sul divano, il telefono è sul bracciolo.</output>
+<div class="scelte"><fieldset><legend>Posizione dell’iPhone</legend><span class="scelta"><label><input type="radio" name="verso" id="ver" value="v" checked><span>Verticale</span></label><label><input type="radio" name="verso" id="ori" value="o"><span>Orizzontale</span></label></span></fieldset><fieldset><legend>Lingua dell’audio</legend><span class="scelta"><label><input type="radio" name="audio" value="it" checked><span>Italiano</span></label><label><input type="radio" name="audio" id="ing" value="en"><span>Inglese</span></label></span></fieldset></div></div>
+
+<style>
+#funziona{background:var(--gia);color:#14120a}
+#funziona :focus-visible{outline-color:#14120a}
+.conf{margin:clamp(30px,5vw,64px) 0;font-size:clamp(1.05rem,3.1vw,2.6rem);line-height:1.15;font-weight:600}
+.conf p{font-size:1rem;font-weight:500;margin-bottom:8px}
+.par{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.par span{padding:.35em .3em;text-align:center;overflow:hidden}
+.sente span{background:#14120a;color:var(--gia)}.sente .no{background:none;color:inherit;box-shadow:inset 0 0 0 2px rgba(20,18,10,.3)}
+.fili{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;height:clamp(28px,5vw,58px)}.fili i{width:4px;background:#14120a;justify-self:center}.fili .no{background:none}
+.sotto span{background:#fff3c4}.sotto .nome{background:var(--elet);color:#fff}
+.passi{list-style:none;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(26px,4vw,56px) clamp(20px,3vw,40px)}
+.passi li{grid-column:span 4}.passi li:nth-child(1),.passi li:nth-child(5){grid-column:span 7}.passi li:nth-child(2),.passi li:nth-child(4){grid-column:span 5}.passi li:nth-child(3){grid-column:span 12;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.42;max-width:44em}.passi li:nth-child(3) h3{font-size:clamp(1.6rem,3.2vw,2.5rem)}
+.passi p{margin-top:8px;max-width:52ch}.passi li:nth-child(3) p{max-width:none}
+@media(max-width:760px){.passi li:nth-child(n){grid-column:1/-1}.conf{font-size:clamp(.86rem,4vw,1.4rem)}}
+</style>
+<section id="funziona"><div class="in">
+<h2>Trova da sola il minuto della puntata</h2>
+<p class="guida">ChiÈ confronta le parole che sente con i sottotitoli. Bastano poche parole capite bene per riconoscere il punto esatto.</p>
+<div class="conf" role="img" aria-label="Le parole sentite dal telefono, stato, Marco e dirlo, coincidono con quelle dei sottotitoli. Due parole capite male vengono ignorate.">
+<p>Quello che sente il telefono</p><div class="par sente"><span class="no">e</span><span>stato</span><span>Marco</span><span class="no">ha</span><span>dirlo</span><span class="no">sera</span></div>
+<div class="fili"><i class="no"></i><i></i><i></i><i class="no"></i><i></i><i class="no"></i></div>
+<div class="par sotto"><span>È</span><span>stato</span><span class="nome">Marco</span><span>a</span><span>dirlo</span><span>ieri</span></div><p style="margin-top:8px">Quello che dicono i sottotitoli al minuto 12:07</p></div>
+<ol class="passi">
+<li><h3>Ascolta e trascrive sul telefono</h3><p>Il microfono sente i dialoghi e il motore vocale di Apple li trasforma in testo, con l’istante in cui ogni parola è stata detta.</p></li>
+<li><h3>Cerca il punto</h3><p>Ogni parola indica i minuti in cui compare. Quando molte indicano lo stesso, il telefono è agganciato.</p></li>
+<li><h3>Mostra i nomi al momento giusto</h3><p>Da lì i nomi arrivano dai sottotitoli, che li scrivono giusti anche quando la voce è confusa o c’è musica. La scheda compare mentre il nome viene detto.</p></li>
+<li><h3>Metti in pausa, salta, torna indietro</h3><p>Se il film tace dove dovrebbero parlare, ChiÈ capisce che è fermo. Dopo un salto ritrova il punto da sola, in genere entro mezzo minuto.</p></li>
+<li><h3>Funziona anche senza sottotitoli</h3><p>In quel caso cerca i nomi direttamente in quello che sente. È più semplice da avviare, ma può perdere qualche nome o confonderlo con una parola simile.</p></li>
+</ol></div></section>
+<style>
+#lingue{background:var(--elet);color:#fff}
+.coppie{list-style:none;margin-top:clamp(28px,4vw,56px);display:grid;gap:3px}
+.coppie li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr);gap:6px 24px;padding:clamp(14px,2vw,24px);background:#1c33c4;align-items:baseline}
+.coppie li:nth-child(even){background:#2039d3}
+.coppie b{font-size:clamp(1.25rem,2.8vw,2.3rem);font-weight:640;line-height:1.1}.coppie small{display:block;font-size:1rem;color:#d5dcff}
+.coppie em{font-style:normal;font-size:1.1rem;line-height:1.35}.coppie .si em{color:var(--gia);font-weight:640}
+.fatti{margin-top:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.3fr 1fr;gap:20px clamp(24px,5vw,72px)}.fatti p{max-width:52ch}
+@media(max-width:700px){.coppie li{grid-template-columns:1fr 1fr}.coppie em{grid-column:1/-1}.fatti{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="lingue"><div class="in">
+<h2>Scegli la lingua che senti dalla TV</h2>
+<p class="guida">Italiano, inglese, spagnolo, francese o tedesco. ChiÈ cerca i sottotitoli nella stessa lingua e traduce solo quando servono.</p>
+<ul class="coppie">
+<li class="si"><b><small>Audio</small>Italiano</b><b><small>Sottotitoli</small>Italiano</b><em>Nessuna traduzione, si parte subito</em></li>
+<li class="si"><b><small>Audio</small>Inglese</b><b><small>Sottotitoli</small>Inglese</b><em>Nessuna traduzione, si parte subito</em></li>
+<li><b><small>Audio</small>Italiano</b><b><small>Sottotitoli</small>Inglese</b><em>Il telefono li traduce in italiano mentre guardi</em></li>
+<li><b><small>Audio</small>Spagnolo</b><b><small>Sottotitoli</small>Inglese</b><em>Il telefono li traduce in spagnolo mentre guardi</em></li>
+</ul>
+<div class="fatti"><p>La traduzione serve solo a riconoscere il punto. La fa l’iPhone, senza abbonamenti, e puoi iniziare a guardare prima che sia finita.</p><p>La lingua resta memorizzata per ogni titolo. Una puntata può avere i sottotitoli in più lingue: se cambi audio, passa a quelli giusti.</p></div>
+</div></section>
+<style>
+#scheda{background:linear-gradient(180deg,#0a1420,#0e2530 60%,var(--ink));overflow:clip}
+.due{margin-top:clamp(30px,4vw,60px);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.due .iph.v{width:100%;max-width:300px;justify-self:center}.due .destra{display:grid;gap:clamp(24px,3vw,40px)}.due .iph.o{width:100%;max-width:640px}
+.due figcaption{margin-top:14px;color:var(--ten)}
+.parti{columns:2;column-gap:44px}.parti div{break-inside:avoid;padding:0 0 18px}.parti dt{font-weight:640;font-size:1.12rem}.parti dd{color:#cfd4e0}
+@media(max-width:820px){.due{grid-template-columns:minmax(0,1fr)}.due>figure:first-child{justify-self:center;width:min(74%,290px)}}
+@media(max-width:560px){.parti{columns:1}}
+</style>
+<section id="scheda"><div class="in">
+<h2>In verticale o in orizzontale</h2>
+<p class="guida">Appoggialo come ti viene comodo. Quando giri l’iPhone, la foto e il nome si allargano per leggerli dal divano.</p>
+<div class="due"><figure><div class="iph v" ><div class="ve"><div class="ui v"><p class="st"><i></i><span>Sincronizzato, 12:06</span></p><img class="ft" alt="Foto di Vera Conti" src="img/vera.webp"><div class="tx"><b>Vera Conti</b><span>Livia Arnaud</span><small>Nominato come «la signora Conti»</small><div class="ba"><u style="transform:scaleX(0.7)"></u></div></div><ul class="re"><li><img alt="" src="img/marco.webp"><span>Marco</span></li><li><img alt="" src="img/irene.webp"><span>Irene</span></li><li><img alt="" src="img/nino.webp"><span>Nino</span></li></ul></div><div class="isola"></div></div></div></figure>
+<div class="destra"><figure><div class="iph o" ><div class="ve"><div class="ui o"><p class="st"><i></i><span>Sincronizzato, 12:06</span></p><img class="ft" alt="Foto di Irene Sala" src="img/irene.webp"><div class="tx"><b>Irene Sala</b><span>Greta Fani</span><small>Nominato come «Irene»</small><div class="ba"><u style="transform:scaleX(0.55)"></u></div></div><ul class="re"><li><img alt="" src="img/vera.webp"><span>Vera</span></li><li><img alt="" src="img/marco.webp"><span>Marco</span></li><li><img alt="" src="img/nino.webp"><span>Nino</span></li></ul></div><div class="isola"></div></div></div></figure>
+<dl class="parti">
+<div><dt>Il volto</dt><dd>La foto del personaggio in scena, quella dell’attore, o tutte e due.</dd></div>
+<div><dt>Nome e attore</dt><dd>Chi è nella storia e chi lo interpreta.</dd></div>
+<div><dt>Il motivo</dt><dd>La parola che l’ha fatto comparire: «Nominato come» se viene dai sottotitoli, «Sentito» se viene dalla voce.</dd></div>
+<div><dt>Il tempo che resta</dt><dd>Una barra che si svuota in 30 secondi. Se il nome viene ripetuto non riparte, a meno che tu non lo voglia.</dd></div>
+<div><dt>Nominati di recente</dt><dd>Gli ultimi volti in piccolo, per chi si è distratto un attimo.</dd></div>
+<div><dt>Un tocco apre i dettagli</dt><dd>Foto più grandi, nomi che lo richiamano, e il pulsante per non farlo comparire più.</dd></div>
+</dl></div></div></div></section>
+
+<style>
+#nomi{background:var(--sup)}
+.casi{list-style:none;margin-top:clamp(28px,4vw,56px);display:grid;gap:clamp(26px,3.4vw,46px)}
+.casi li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px clamp(20px,5vw,72px);align-items:start}
+.casi q{quotes:"«" "»";font-size:clamp(1.55rem,4vw,3.1rem);line-height:1.05;font-weight:640;letter-spacing:-.018em;color:var(--gia)}
+.casi h3{margin-bottom:6px}.casi p{max-width:50ch;color:#d5d9e4}
+.cit{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.fac{display:inline-flex;gap:8px}.fac img{width:84px;height:100px;object-fit:cover;border-radius:16px}.fac.du img{width:62px;height:74px;border-radius:12px;opacity:.85}.fac.pi img{width:52px;height:62px;border-radius:11px}
+@media(max-width:700px){.fac img{width:66px;height:79px}.casi li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="nomi"><div class="in">
+<h2>Un nome può voler dire molte cose</h2>
+<ul class="casi">
+<li><div class="cit"><q>La signora Conti</q><span class="fac "><img alt="Vera Conti" src="img/vera.webp"></span></div><div><h3>Vera, non Nino</h3><p>Se il cognome è di famiglia, titoli come «signora» o «ambasciatrice» fanno capire di chi si parla.</p></div></li>
+<li><div class="cit"><q>Conti</q><span class="fac du"><img alt="Vera Conti" src="img/vera.webp"><img alt="Nino Conti" src="img/nino.webp"></span></div><div><h3>Forse Vera, forse Nino</h3><p>Senza altri indizi il nome è incerto: i due volti compaiono in piccolo, con scritto «forse».</p></div></li>
+<li><div class="cit"><q>Silente</q></div><div><h3>Albus Dumbledore, ma in italiano</h3><p>Quando il doppiaggio cambia i nomi, ChiÈ li prende dalla pagina italiana della serie. Con l’audio inglese tornano gli originali.</p></div></li>
+<li><div class="cit"><q>Una rosa rossa</q></div><div><h3>È un fiore, non Rosa</h3><p>Le parole comuni che sono anche nomi contano solo quando sono scritte come un nome proprio.</p></div></li>
+<li><div class="cit"><q>Marco, di nuovo</q><span class="fac pi"><img alt="Marco Valenti" src="img/marco.webp"></span></div><div><h3>Ormai lo conosci</h3><p>Dopo 8 volte un volto è noto: resta in piccolo e lascia il posto grande a chi conosci meno.</p></div></li>
+</ul></div></section>
+<style>
+#impostazioni{background:#eef0ea;color:#10131c}
+#impostazioni :focus-visible{outline-color:var(--elet)}
+.gruppi{margin-top:clamp(28px,4vw,56px);columns:2;column-gap:clamp(28px,5vw,80px)}
+.gruppo{break-inside:avoid;margin-bottom:38px}.gruppo h3{font-size:1.55rem;padding-bottom:10px;border-bottom:3px solid #10131c}
+.gruppo div{padding:12px 0;border-bottom:1px solid #c3c8cf}.gruppo dt{font-weight:640}.gruppo dd{color:#3a4152}.gruppo dd b{color:var(--elet);font-weight:640}
+@media(max-width:760px){.gruppi{columns:1}}
+</style>
+<section id="impostazioni"><div class="in">
+<h2>Tutto quello che puoi regolare</h2>
+<p class="guida">In blu trovi il valore di partenza. Le modifiche valgono subito e per tutti i titoli.</p>
+<div class="gruppi">
+<div class="gruppo"><h3>Scheda</h3><dl>
+<div><dt>Quanto resta visibile</dt><dd><b>30 secondi</b>, da 5 a 120. Oppure fissa fino al prossimo nome.</dd></div>
+<div><dt>Se il nome viene ridetto</dt><dd><b>Il tempo non riparte</b>, oppure riparte.</dd></div>
+<div><dt>Se arriva un altro nome</dt><dd><b>Aspetta 4 secondi</b>, oppure cambia subito.</dd></div>
+<div><dt>Foto grande</dt><dd><b>Personaggio</b>, attore o entrambe.</dd></div>
+<div><dt>Nominati di recente</dt><dd><b>3</b>, 6 o nessuno.</dd></div></dl></div>
+<div class="gruppo"><h3>Riconoscimento</h3><dl>
+<div><dt>Precisione</dt><dd>Severa, <b>normale</b> o permissiva: meno errori oppure più nomi trovati.</dd></div>
+<div><dt>Nomi incerti</dt><dd>In grande, <b>solo in piccolo</b> o nascosti.</dd></div>
+<div><dt>Chi è nominato spesso</dt><dd>Sempre in grande, oppure <b>poi in piccolo</b>.</dd></div>
+<div><dt>Solo personaggi principali</dt><dd><b>Spento</b>. Acceso, ignora i ruoli minori.</dd></div>
+<div><dt>Motore</dt><dd><b>Automatico</b>. Con i sottotitoli usa Conversazione, senza usa Nomi suggeriti, che conosce già i nomi del cast.</dd></div></dl></div>
+<div class="gruppo"><h3>Schermo</h3><dl>
+<div><dt>Modalità sala</dt><dd><b>Spenta</b>. Sfondo nero e colori attenuati, per non disturbare al buio.</dd></div>
+<div><dt>Testo grande</dt><dd><b>Spento</b>. Per leggere dal divano.</dd></div>
+<div><dt>Frase ascoltata</dt><dd><b>Accesa</b>. Mostra quello che il telefono sta capendo.</dd></div>
+<div><dt>Elenco del cast</dt><dd><b>Acceso</b>. Nascondilo se temi anticipazioni.</dd></div>
+<div><dt>In orizzontale</dt><dd>La scheda si allarga da sola quando giri il telefono.</dd></div></dl></div>
+<div class="gruppo"><h3>Altro</h3><dl>
+<div><dt>Vibrazione a ogni nuovo volto</dt><dd><b>Spenta</b>. Utile se il telefono è in mano.</dd></div>
+<div><dt>OpenSubtitles</dt><dd>La tua chiave gratuita e, se vuoi, il tuo account.</dd></div>
+<div><dt>Copia trascrizione</dt><dd>Copia quello che il telefono ha capito, per controllare cosa non ha funzionato.</dd></div>
+<div><dt>Ripristina</dt><dd>Torna ai valori di partenza senza toccare i titoli salvati.</dd></div></dl></div>
+</div></div></section>
+<style>
+.dove{margin-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(28px,5vw,80px)}
+.dove h3{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:12px}.dove ul{list-style:none}.dove li{padding:12px 0;border-top:1px solid var(--riga)}.dove>div:first-child li{font-size:clamp(1.15rem,1.9vw,1.45rem);line-height:1.35}.dove>div:last-child{color:#cfd4e0}
+@media(max-width:760px){.dove{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="privacy"><div class="in">
+<h2>La tua voce non lascia il telefono</h2>
+<div class="dove"><div><h3>Resta sull’iPhone</h3><ul><li>L’audio viene trascritto al momento e mai salvato.</li><li>Le frasi si cancellano quando esci dal titolo.</li><li>Il riconoscimento e la traduzione girano sul telefono.</li><li>Chiave e password stanno nel portachiavi di iOS.</li><li>Nessun riconoscimento dei volti: conta solo il nome sentito.</li></ul></div>
+<div><h3>Arriva da internet</h3><ul><li>Cast e foto: TVmaze per le serie, Wikipedia per i film.</li><li>Nomi del doppiaggio: Wikidata e Wikipedia.</li><li>Sottotitoli: OpenSubtitles, oppure un tuo file .srt.</li><li>I pacchetti delle lingue: da Apple, solo la prima volta.</li></ul></div></div>
+</div></section>
+<style>
+#iniziare{background:linear-gradient(115deg,var(--gia) 0 46%,#f3ead8 62%,#8fa5ff);color:#11131c}
+#iniziare :focus-visible{outline-color:#11131c}
+.avvio{margin-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:start}
+.avvio ol{list-style:none;counter-reset:p}.avvio ol li{counter-increment:p;display:grid;grid-template-columns:2.2ch 1fr;gap:0 18px;padding:16px 0;border-top:2px solid rgba(17,19,28,.85)}.avvio ol li::before{content:counter(p);font-size:2rem;font-weight:680;line-height:1.05;grid-row:span 2}.avvio ol p{grid-column:2}
+.serve{background:#11131c;color:var(--txt);padding:clamp(22px,3vw,36px);clip-path:polygon(26px 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%,0 26px)}.serve ul{padding-left:1.1em;margin-top:12px}.serve li{margin:9px 0}
+@media(max-width:820px){.avvio{grid-template-columns:minmax(0,1fr)}#iniziare{background:linear-gradient(175deg,var(--gia) 0 52%,#f3ead8 74%,#8fa5ff)}}
+</style>
+<section id="iniziare"><div class="in">
+<h2>La prima volta, in cinque passi</h2>
+<div class="avvio"><ol>
+<li><h3>Cerca il titolo</h3><p>Scrivi la serie o il film e tocca quello giusto. Il cast si prepara da solo e resta fra i «Già pronti».</p></li>
+<li><h3>Scegli la lingua dell’audio</h3><p>Quella che senti dalla TV, non quella dei sottotitoli.</p></li>
+<li><h3>Scegli la puntata</h3><p>Tocca «Sottotitoli», poi stagione e puntata. Se non si sincronizzano, prova un’altra versione dall’elenco.</p></li>
+<li><h3>Appoggia il telefono vicino alla TV</h3><p>Usa gli altoparlanti: con le cuffie il telefono non sente nulla.</p></li>
+<li><h3>Tocca Ascolta</h3><p>Compare «Cerco il punto della puntata», poi «Sincronizzato». Da lì guarda e basta.</p></li>
+</ol>
+<div class="serve"><h3>Che cosa serve</h3><ul><li>Un iPhone con iOS 26 o successivo.</li><li>Internet per preparare il titolo e la lingua.</li><li>Una chiave gratuita di OpenSubtitles: 5 download al giorno, 20 con un account. Una puntata già scaricata non conta più.</li><li>Un computer per l’installazione. ChiÈ è una versione di prova e non è sull’App Store: si installa con AltStore e, con un Apple ID gratuito, va rinnovata ogni 7 giorni.</li></ul></div></div>
+</div></section>
+<style>
+.dom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,80px)}
+details{border-top:1px solid var(--riga)}details:last-child{border-bottom:1px solid var(--riga)}
+summary{cursor:pointer;padding:18px 0;font-size:1.2rem;font-weight:600;line-height:1.3}details p{padding:0 0 20px;color:#cfd4e0;max-width:60ch}
+footer{padding-block:36px;border-top:1px solid var(--riga);color:var(--ten);font-size:.95rem}footer p{max-width:90ch;margin-top:6px}footer b{color:var(--gia);font-size:1.3rem}
+@media(max-width:820px){.dom{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="domande"><div class="in dom">
+<h2>Che cosa non sa fare</h2>
+<div>
+<details open><summary>Riconosce chi è inquadrato?</summary><p>No. Il telefono non guarda lo schermo: mostra chi viene nominato, anche se in quel momento non si vede.</p></details>
+<details><summary>Perché a volte dice «Cerco il punto»?</summary><p>Succede dopo un salto, una pausa, la pubblicità o una lunga scena senza dialoghi. Riprende da sola appena sente abbastanza parole.</p></details>
+<details><summary>E se nella stanza si parla?</summary><p>Le voci vicine al telefono possono confonderla. Più il telefono è vicino alla TV, meglio è.</p></details>
+<details><summary>Se la serie non ha foto dei personaggi?</summary><p>Mostra quella dell’attore. Se manca anche quella, le iniziali del nome.</p></details>
+<details><summary>Un personaggio compare per sbaglio. Che faccio?</summary><p>Tocca la scheda: puoi togliere il nome che lo richiama, aggiungerne uno, o ignorarlo per tutto il titolo.</p></details>
+<details><summary>Funziona in tutte e cinque le lingue allo stesso modo?</summary><p>L’italiano è il più provato. L’inglese e soprattutto spagnolo, francese e tedesco sono nuovi e possono avere qualche difetto.</p></details>
+</div></div></section>
+<footer><div class="in"><b>ChiÈ</b><p>Versione 0.6, dicembre 2026. Cast e foto nell’app da TVmaze e Wikipedia, licenza CC BY-SA 4.0. Subtitles provided by OpenSubtitles.com.</p><p>La scena, i personaggi e gli attori di questa pagina sono inventati. I volti sono generati dall’intelligenza artificiale (<a href="https://github.com/faker-js/assets-person-portrait">Faker Assets, licenza CC0</a>) e il salotto è una ricostruzione 3D.</p></div></footer>
+
+
+<script>
+{
+const $=i=>document.getElementById(i),palco=$('inizio'),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const SET={largo:{asp:1.6,tv:[30.82,18.95,66.34,50.95],b:[79.42,95.35],h:31.2},alto:{asp:9/14,tv:[12.0,24.38,88.0,51.95],b:[79.72,80.75],h:26.7}};
+const CHI={marco:['Marco Valenti','Dario Selmi'],vera:['Vera Conti','Livia Arnaud'],nino:['Nino Conti','Elio Brandi'],irene:['Irene Sala','Greta Fani']};
+const LUCE={marco:[.92,1,.86],nino:[.72,.86,1.1],vera:[.62,.86,1.25],irene:[1.25,1,.68],titolo:[.45,.62,1.2]};
+/* inizio, durata, chi parla, italiano, inglese, istante del nome, chi viene nominato, spiegazione */
+const COP=[
+[.8,3.4,'nino','Chi ti ha detto del faro?','Who told you about the lighthouse?',0,'','Nessun nome: il telefono ascolta e aspetta.'],
+[4.8,3.4,'vera','È stato |Marco|.','It was |Marco|.',5.7,'marco','Parla Vera, ma il nome è Marco. Il telefono vibra e mostra lui.'],
+[12.2,3.6,'irene','C’era anche la signora |Conti|.','Mrs. |Conti| was there too.',13.7,'vera','«La signora Conti» basta per capire che si parla di Vera.'],
+[20,3.4,'marco','Chiedilo a |Irene|.','Ask |Irene|.',21,'irene','Chi c’era prima scende fra i nominati di recente.'],
+[27.6,3.6,'vera','|Nino| lo sa già.','|Nino| already knows.',28,'nino','Con l’iPhone in orizzontale la scheda si allarga.']];
+const FINE=37,ATT=.95;
+const lis=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*x*(x*(x*6-15)+10)},mix=(a,b,k)=>a+(b-a)*k;
+let S,W,H,Sw,Sh,D,T=-9,va=false,prima=0,vista=true,verso=null,quale='',orolo=0,vibrato=-1;
+const eff=$('effetti'),ex=eff.getContext('2d'),cv=$('stanza');
+
+/* stanza: tre pose della stessa luce, sommate */
+const gl=cv.getContext('webgl2',{antialias:false,alpha:false});let U={},pronte=0;
+const FR=`#version 300 es
+precision highp float;in vec2 v;out vec4 o;uniform sampler2D c,t,p;uniform vec2 cen,ext;uniform float lam,ltv,lte,sf,tm;uniform vec3 tin;uniform vec4 rt;uniform vec2 te;uniform float asp;
+vec3 L(sampler2D s,vec2 u,float k){if(k<.02)return pow(texture(s,u).rgb,vec3(2.2));float l=k*4.2;vec3 a=vec3(0);for(int i=0;i<20;i++){float g=float(i)*2.4,r=sqrt(float(i)+.5)*.0062*k;a+=pow(textureLod(s,u+vec2(cos(g),sin(g)*asp)*r,l*.95).rgb,vec3(2.2));}return a/20.;}
+float h(vec2 q){return fract(sin(dot(q,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec2 u=cen+(v-.5)*ext;float k=sf*smoothstep(.02,.16,distance(u*vec2(asp,1.),te*vec2(asp,1.)));
+vec3 a=L(c,u,k)*lam+L(t,u,k)*tin*ltv+L(p,u,k)*vec3(1.,.93,.8)*lte;
+vec2 d=max(max(rt.xy-u,u-rt.zw),0.)*vec2(asp,1.);a+=tin*ltv*.045*exp(-length(d)*13.);
+vec2 q=v-.5;a*=1.-dot(q,q)*.62;a=a/(1.+a*.12);o=vec4(pow(a,vec3(1./2.2))+(h(v*917.+fract(tm))-.5)*.022,1.);}`;
+if(gl){const pr=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,'#version 300 es\nout vec2 v;void main(){vec2 p=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);v=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0,1);}'],[gl.FRAGMENT_SHADER,FR]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));gl.attachShader(pr,x)}gl.linkProgram(pr);gl.useProgram(pr);gl.bindVertexArray(gl.createVertexArray());
+for(const n of['c','t','p','cen','ext','lam','ltv','lte','sf','tm','tin','rt','te','asp'])U[n]=gl.getUniformLocation(pr,n)}
+function carica(){pronte=0;const q=quale;['casa','tv','telefono'].forEach((n,i)=>{const im=new Image();im.onload=()=>{if(q!==quale)return;gl.activeTexture(gl.TEXTURE0+i);const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.uniform1i(U['ctp'[i]],i);pronte++;if(pronte===3){cv.style.visibility='visible';quadro()}};im.src=`img/${q}-${n}.webp`})}
+function misura(){W=palco.clientWidth;H=palco.clientHeight;D=Math.min(devicePixelRatio||1,2);const q=W/H<.72?'alto':'largo';S=SET[q];Sw=Math.max(W,H*S.asp);Sh=Sw/S.asp;
+ for(const c of[cv,eff]){const m=c===cv?Math.min(D,1920/W):D;c.width=W*m;c.height=H*m}if(gl){gl.viewport(0,0,cv.width,cv.height);if(q!==quale){quale=q;cv.style.visibility='hidden';carica()}}}
+
+/* tutto dipende solo dal punto della scena */
+function orientamento(){if(verso!==null){const k=lis(0,.7,orolo-verso.q);return mix(1-verso.a,verso.a,k)}return lis(25.6,26.6,T)*(1-lis(35.2,36.2,T))}
+function quadro(){
+ if(!S)return;const alto=quale==='alto',t=T<0?0:T,O=orientamento();
+ const inTit=T<0?1-lis(-1.9,.5,T):lis(35.2,FINE,T);
+ /* telefono e TV nella stanza */
+ const s0=S.h/100*Sh/753,oz=mix(376.5,180,O),tvw=(S.tv[2]-S.tv[0])/100*Sw,tvh=(S.tv[3]-S.tv[1])/100*Sh;
+ const pt={x:(S.b[0]/100-(alto?.045*O:0))*Sw,y:S.b[1]/100*Sh-oz*s0};
+ let vic=0;for(const c of COP)if(c[5])vic=Math.max(vic,lis(c[5]+.55,c[5]+1.6,T)*(1-lis(c[5]+5,c[5]+6.1,T)));
+ const zt=Math.min(.95*W/tvw,(alto?.6:.74)*H/tvh),pv=.79*H/(753*s0),po=Math.min(.93*W/(753*s0),.56*H/(360*s0)),zp=mix(pv,po,O);
+ const z1=Math.max(W/Sw,H/Sh);let z=Math.exp(mix(Math.log(z1),Math.log(zt),inTit));z=Math.exp(mix(Math.log(z),Math.log(zp),vic));
+ let cx=Sw/2,cy=Sh-H/2/z1;const respiro=calmo?0:Math.sin(orolo*.35)*.004;z*=1+respiro+.004;
+ cx=mix(cx,(S.tv[0]+S.tv[2])/200*Sw,inTit);cy=mix(cy,(S.tv[1]+S.tv[3])/200*Sh+(alto?.09:.075)*H/z,inTit);const kv=vic*vic*(3-2*vic);cx=mix(cx,pt.x,kv);cy=mix(cy,pt.y+(alto?.045:.045)*H/z,kv);
+ cx=Math.max(W/2/z,Math.min(Sw-W/2/z,cx));cy=Math.max(H/2/z,Math.min(Sh-H/2/z,cy));
+ const X=x=>(x-cx)*z+W/2,Y=y=>(y-cy)*z+H/2,PX=mix(X(pt.x),W/2,kv);const te=palco.querySelector('header nav');te.style.opacity=alto||H<560?1-kv:1;te.style.pointerEvents=(alto||H<560)&&kv>.5?'none':'';
+ /* chi parla, chi è nominato */
+ let bat=null,gr=null,ul=0;const rec=[];for(const c of COP){if(t>=c[0]&&t<(c[5]?c[5]+5.2:c[0]+c[1])&&T>=0)bat=c;if(t>=c[0])ul=c;if(c[5]&&t>=c[5]+ATT){if(gr)rec.unshift(gr[6]);gr=c}}
+ const parla=ul?ul[2]:'nino',film=T<0?0:lis(.1,.9,T)*(1-lis(35,35.8,T));
+ /* vibrazione */
+ let vb=0,dv=9;for(const c of COP)if(c[5]){const d=t-c[5]-ATT;if(d>=0&&d<6)dv=d;if(d>=0&&d<1.25)vb=(d<.5||d>.72)?1:0;if(d>=0&&d<.3&&va&&vibrato!==c[5]){vibrato=c[5];try{navigator.userActivation?.hasBeenActive&&navigator.vibrate?.([220,100,220])}catch{}}}
+ const tr=calmo?0:vb*Math.sin(t*150),tr2=calmo?0:vb*Math.cos(t*131);
+ /* luci */
+ const b=mix(1,.56,film),fl=calmo?1:1+.07*Math.sin(orolo*7.3)*Math.sin(orolo*2.1)+.03*Math.sin(orolo*23);const li=LUCE.titolo.map((v,i)=>mix(v,LUCE[parla][i],film));
+ if(gl&&pronte===3){gl.uniform2f(U.cen,cx/Sw,cy/Sh);gl.uniform2f(U.ext,W/z/Sw,H/z/Sh);gl.uniform1f(U.lam,b);gl.uniform1f(U.ltv,(.95+.5*film)*fl);gl.uniform1f(U.lte,(gr?.9:.22)+1.8*Math.exp(-dv*2.2));gl.uniform1f(U.sf,Math.max(kv,inTit*.35));gl.uniform1f(U.tm,calmo?0:orolo%1);gl.uniform3f(U.tin,...li);gl.uniform4f(U.rt,...S.tv.map(v=>v/100));gl.uniform2f(U.te,pt.x/Sw,S.b[1]/100);gl.uniform1f(U.asp,S.asp);gl.drawArrays(gl.TRIANGLES,0,3)}
+ /* TV */
+ const tv=$('tv');tv.style.transform=`translate(${X(S.tv[0]/100*Sw)}px,${Y(S.tv[1]/100*Sh)}px) scale(${tvw*z/1000},${tvh*z/562})`;tv.style.filter=kv>.03?`blur(${kv*9}px)`:'';
+ const rip=tv.lastElementChild,at=$('attore');rip.style.opacity=film;const sr=`img/${parla}-tv.webp`;if(at.getAttribute('src')!==sr)at.setAttribute('src',sr);if(ul)at.style.transform=`scale(${1.03+.012*(t-ul[0])})`;
+ /* telefono */
+ const s=s0*z,m=$('mov'),ang=O*90+tr2*1.7;m.style.opacity=1-inTit;m.style.transform=`translate(${PX+tr*8*Math.min(1,s*1.6)}px,${Y(pt.y)}px) rotate(${ang}deg) scale(${s}) translate(-180px,-376.5px)`;
+ interfaccia(gr,rec,t,O);
+ /* parola che vola ed effetti */
+ ex.setTransform(eff.width/W,0,0,eff.height/H,0,0);ex.clearRect(0,0,W,H);const A=[X((S.tv[0]+S.tv[2])/200*Sw),Y(S.tv[3]/100*Sh-tvh*.12)],B=[PX,Y(pt.y)],Q=[(A[0]+B[0])/2+(alto?-W*.12:W*.04),Math.min(A[1],B[1])-H*(alto?.02:.10)];
+ const bez=k=>[(1-k)**2*A[0]+2*k*(1-k)*Q[0]+k*k*B[0],(1-k)**2*A[1]+2*k*(1-k)*Q[1]+k*k*B[1]];
+ const pa=$('parola');let vola=0;
+ if(!calmo){polvere(X,Y,film,li)}
+ for(const c of COP)if(c[5]){const d=t-c[5];
+  if(d>=0&&d<ATT&&!calmo){const k=lis(0,ATT,d),p=bez(k);vola=1;pa.textContent=c[3].match(/\|(.+?)\|/)[1];const g=(alto?1:1.5)*(1.15-.5*k);pa.style.opacity=Math.min(1,d*9)*(1-lis(ATT-.12,ATT,d));pa.style.transform=`translate(${p[0]}px,${p[1]}px) translate(-50%,-50%) scale(${g})`}
+  if(d>=-.05&&d<ATT+.35&&!calmo){const a=lis(.1,ATT+.35,d),f=lis(0,ATT,d);ex.lineWidth=alto?2:3;ex.lineCap='round';for(let i=0;i<72;i++){const k=i/72;if(k<a||k>f)continue;const p=bez(k),q=bez(k+.01),n=Math.hypot(q[0]-p[0],q[1]-p[1])||1,h=(alto?9:17)*Math.abs(Math.sin(i*1.7)*Math.sin(i*.61+orolo*14))+2,ux=-(q[1]-p[1])/n,uy=(q[0]-p[0])/n;ex.strokeStyle=`rgba(255,217,90,${.9*(1-(f-k)*1.5)})`;ex.beginPath();ex.moveTo(p[0]-ux*h,p[1]-uy*h);ex.lineTo(p[0]+ux*h,p[1]+uy*h);ex.stroke()}}
+  const e=d-ATT;if(e>=0&&e<1.7){for(let i=0;i<4;i++){const k=(e-i*.2)/1;if(k<=0||k>=1)continue;const g=k*150*s,w=mix(360,753,O)*s/2+g,h=mix(753,360,O)*s/2+g;ex.strokeStyle=`rgba(255,217,90,${(1-k)**1.6*.85})`;ex.lineWidth=(1-k)*7*Math.max(s,.35)+.6;ex.beginPath();ex.roundRect(PX-w,Y(pt.y)-h,w*2,h*2,60*s+g);ex.stroke()}}}
+ if(!vola)pa.style.opacity=0;
+ /* testi */
+ const en=$('ing').checked,fr=bat?bat[en?4:3]:'',el=$('battuta'),ch=fr+(bat&&bat[5]&&t>=bat[5]);if(el.dataset.k!==ch){el.dataset.k=ch;el.replaceChildren(...fr.split('|').map((x,i)=>{if(i%2){const k=document.createElement('mark');k.textContent=x;if(t>=bat[5])k.className='ora';return k}return x}))}
+ const no=T<0||T>=FINE?'Scena inventata, tempi accorciati. Tu sei sul divano, il telefono è sul bracciolo.':ul?ul[7]:COP[0][7];if($('nota').textContent!==no)$('nota').textContent=no;
+ $('invito').hidden=!(T<-1.6||T>=FINE);if(document.activeElement!==$('tempo')||va)$('tempo').value=t;$('tempo').setAttribute('aria-valuetext',`${Math.round(t)} secondi su ${FINE}`);
+}
+const GRA=Array.from({length:46},(_,i)=>[(i*.618)%1,(i*.377+.13)%1,.4+(i*.71)%1]);
+function polvere(X,Y,f,li){if(f<.02)return;ex.fillStyle=`rgb(${li.map(v=>Math.min(255,v*190+40)|0)})`;for(const[a,b,c]of GRA){const x=X((S.tv[0]+(S.tv[2]-S.tv[0])*(a*1.5-.25)+Math.sin(orolo*.13*c+a*9)*2)/100*Sw),y=Y((S.tv[1]+8+((b*62+orolo*.5*c)%62))/100*Sh);ex.globalAlpha=f*.34*(.4+.6*Math.sin(orolo*c+b*20)**2);ex.beginPath();ex.arc(x,y,c*1.25,0,7);ex.fill()}ex.globalAlpha=1}
+const uis=[...document.querySelectorAll('#mov .ui')],att=document.querySelector('.attesa'),stanghe=[...att.querySelectorAll('i')],orz=document.querySelector('#mov .oriz');let scritto='';
+function interfaccia(g,rec,t,O){
+ orz.style.opacity=lis(.4,.6,O);att.style.opacity=g?1-lis(0,.14,t-g[5]-ATT):1;att.style.transform=O>.5?'rotate(-90deg)':'';
+ stanghe.forEach((e,i)=>e.style.transform=`scaleY(${calmo?.4:.15+.8*Math.abs(Math.sin(orolo*3.1+i*1.3)*Math.sin(orolo*1.7+i*.7))})`);
+ if(!g)return;const d=t-g[5]-ATT,en=$('ing').checked,par=g[en?4:3].match(/\|(.+?)\|/)[1],uniq=[...new Set(rec)].filter(k=>k!==g[6]),k=g[6]+uniq+par;
+ uis.forEach(u=>{if(k!==scritto){u.querySelector('.ft').src=`img/${g[6]}.webp`;u.querySelector('.tx b').textContent=CHI[g[6]][0];u.querySelector('.tx span').textContent=CHI[g[6]][1];u.querySelector('small').textContent=`Nominato come «${par}»`;u.querySelector('.re').innerHTML=uniq.map(x=>`<li><img alt="" src="img/${x}.webp"><span>${CHI[x][0].split(' ')[0]}</span></li>`).join('')}
+  u.querySelector('.st span').textContent=`Sincronizzato, 12:${String(t|0).padStart(2,'0')}`;u.querySelector('u').style.transform=`scaleX(${Math.max(0,1-d/11).toFixed(3)})`;const f=u.querySelector('.ft'),e=calmo?1:lis(0,.7,d);f.style.transform=`scale(${.72+.28*e})`;f.style.opacity=.2+.8*e});scritto=k}
+function tasto(){$('play').textContent=va?'Pausa':T>=FINE?'Rivedi':T<-1.9?'Avvia':'Riprendi'}
+function parti(){if(T>=FINE)T=-2;if(T<-2)T=-2;va=true;verso=null;$('ver').checked=true;tasto();$('invito').hidden=true}
+let u0=0;function giro(o){requestAnimationFrame(giro);const dt=Math.min(.1,(o-u0)/1000);if(!vista||document.hidden){u0=o;return}if(dt<.012)return;u0=o;orolo+=dt;
+ if(va){T=Math.min(FINE,T+dt);if(verso===null){const h=orientamento()>.5;if($('ori').checked!==h)(h?$('ori'):$('ver')).checked=true}if(T>=FINE){va=false;tasto()}}quadro()}
+if(ex){
+ palco.classList.add('viva');misura();new ResizeObserver(()=>{misura();quadro()}).observe(palco);new IntersectionObserver(e=>{vista=e[0].isIntersecting}).observe(palco);
+ $('play').addEventListener('click',()=>{if(va){va=false;tasto()}else if(T>=FINE||T<-1.9)parti();else{va=true;tasto()}});$('via').addEventListener('click',parti);
+ $('tempo').addEventListener('input',e=>{T=+e.target.value;va=false;tasto();quadro()});
+ for(const[i,a]of[['ver',0],['ori',1]])$(i).addEventListener('change',()=>{const p=orientamento();verso={a,q:Math.abs(p-a)<.5?orolo-9:orolo};quadro()});
+ document.querySelectorAll('[name=audio]').forEach(i=>i.addEventListener('change',()=>{scritto='';quadro()}));
+ if(calmo){T=8;tasto();quadro()}else setTimeout(()=>{if(T===-9&&!va&&scrollY<200){parti()}},4200);
+ if(calmo){}else requestAnimationFrame(giro);
+ globalThis.__scena=(t,o)=>{va=false;T=t;orolo=o??t;quadro()};
+ if(calmo){let q=0;const g=o=>{if(va){T=Math.min(FINE,T+Math.min(.1,(o-q)/1000));orolo+=.016;if(T>=FINE){va=false;tasto()}quadro()}else if(verso){orolo+=.05;quadro()}q=o;requestAnimationFrame(g)};requestAnimationFrame(g)}
+}
+
+}
+</script>
+</body>
+</html>
